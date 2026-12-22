@@ -1,4 +1,4 @@
-import type { IconLibraryName } from "shadcn-svelte/icons";
+import type { IconLibraryName } from "@fractaldesign/fractalsvelte-shadcn/icons";
 import type { Component } from "svelte";
 
 export const lucideIconLoader = createIconLoader("lucide");

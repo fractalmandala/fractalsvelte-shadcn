@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { mode } from "mode-watcher";
-	import { PRESET_CHART_COLORS } from "shadcn-svelte/preset";
+	import { PRESET_CHART_COLORS } from "@fractaldesign/fractalsvelte-shadcn/preset";
 	import * as Picker from "$lib/components/picker/index.js";
 	import { useDesignSystem } from "$lib/features/design-system/index.js";
 	import {

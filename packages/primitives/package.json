@@ -3,18 +3,15 @@
 	"version": "0.0.1",
 	"description": "Unstyled components for Svelte.",
 	"license": "MIT",
-	"author": {
-		"name": "huntabyte",
-		"url": "https://twitter.com/huntabyte"
-	},
+	"author": "Fractalmandala",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/huntabyte/shadcn-svelte.git",
+		"url": "https://github.com/fractalmandala/fractalsvelte-shadcn.git",
 		"directory": "packages/primitives"
 	},
-	"homepage": "https://shadcn-svelte.com",
+	"homepage": "https://github.com/fractalmandala/fractalsvelte-shadcn#readme",
 	"bugs": {
-		"url": "https://github.com/huntabyte/shadcn-svelte/issues"
+		"url": "https://github.com/fractalmandala/fractalsvelte-shadcn/issues"
 	},
 	"publishConfig": {
 		"access": "public"

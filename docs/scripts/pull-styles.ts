@@ -1,5 +1,5 @@
 import fs from "node:fs/promises";
-import { PRESET_STYLES } from "shadcn-svelte/preset";
+import { PRESET_STYLES } from "@fractaldesign/fractalsvelte-shadcn/preset";
 
 /**
  * Pulls the upstream style CSS verbatim. These files are intentionally not

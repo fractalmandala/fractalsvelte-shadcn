@@ -4,14 +4,14 @@ import { exec, spawn } from "node:child_process";
 import { promisify } from "node:util";
 import { injectStyleClasses } from "@shadcn-svelte/parity/inject-style-classes";
 import { rimraf } from "rimraf";
-import { PRESET_STYLES, type PresetConfig } from "shadcn-svelte/preset";
+import { PRESET_STYLES, type PresetConfig } from "@fractaldesign/fractalsvelte-shadcn/preset";
 import {
 	componentsJsonSchema,
 	registryItemSchema,
 	registrySchema,
 	type Registry,
 	type RegistryItemType,
-} from "shadcn-svelte/schema";
+} from "@fractaldesign/fractalsvelte-shadcn/schema";
 import { toJSONSchema } from "zod";
 import { buildRegistry } from "./registry.js";
 import { getColorsData } from "../src/lib/components/colors/colors.js";

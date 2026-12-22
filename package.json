@@ -1,11 +1,8 @@
 {
-	"name": "@fractalsvelte-shadcn/monorepo",
+	"name": "@fractaldesign/fractalsvelte-shadcn-monorepo",
 	"version": "0.0.1",
 	"description": "monorepo for fractalsvelte-shadcn — zero-Tailwind Svelte 5 UI library with pure CSS and Fractalstyler",
-	"author": {
-		"name": "huntabyte",
-		"url": "https://twitter.com/huntabyte"
-	},
+	"author": "Fractalmandala",
 	"private": true,
 	"scripts": {
 		"build": "pnpm build:docs",
@@ -35,7 +32,11 @@
 	"packageManager": "pnpm@12.14.0",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/huntabyte/shadcn-svelte.git"
+		"url": "https://github.com/fractalmandala/fractalsvelte-shadcn.git"
+	},
+	"homepage": "https://github.com/fractalmandala/fractalsvelte-shadcn#readme",
+	"bugs": {
+		"url": "https://github.com/fractalmandala/fractalsvelte-shadcn/issues"
 	},
 	"license": "MIT",
 	"type": "module",

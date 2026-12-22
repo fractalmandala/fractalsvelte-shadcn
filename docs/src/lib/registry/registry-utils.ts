@@ -1,9 +1,9 @@
 import { injectStyleClasses } from "@shadcn-svelte/parity/inject-style-classes";
-import { transformIcons } from "shadcn-svelte/transformers/icons";
-import { transformMenu } from "shadcn-svelte/transformers/menu";
+import { transformIcons } from "@fractaldesign/fractalsvelte-shadcn/transformers/icons";
+import { transformMenu } from "@fractaldesign/fractalsvelte-shadcn/transformers/menu";
 import { type IconLibraryName } from "./config.js";
 import type { MenuColorValue, StyleName } from "./config.js";
-import type { RegistryItemFile } from "shadcn-svelte/schema";
+import type { RegistryItemFile } from "@fractaldesign/fractalsvelte-shadcn/schema";
 
 export type FileTree = {
 	name: string;

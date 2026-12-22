@@ -1,7 +1,7 @@
 {
 	"name": "@shadcn-svelte/sv",
 	"version": "0.0.1",
-	"description": "sv add-on that initializes shadcn-svelte and adds components",
+	"description": "sv add-on that initializes fractalsvelte-shadcn and adds components",
 	"keywords": [
 		"sv-add",
 		"svelte",
@@ -10,15 +10,15 @@
 	],
 	"type": "module",
 	"license": "MIT",
-	"homepage": "https://shadcn-svelte.com/docs",
-	"author": {
-		"name": "huntabyte & CokaKoala",
-		"url": "https://twitter.com/huntabyte"
-	},
+	"homepage": "https://github.com/fractalmandala/fractalsvelte-shadcn#readme",
+	"author": "Fractalmandala",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/huntabyte/shadcn-svelte.git",
+		"url": "https://github.com/fractalmandala/fractalsvelte-shadcn.git",
 		"directory": "sv-addons/sv"
+	},
+	"bugs": {
+		"url": "https://github.com/fractalmandala/fractalsvelte-shadcn/issues"
 	},
 	"scripts": {
 		"demo:create": "sv create demo --types ts --template minimal --no-add-ons --no-install && cd demo && pnpm install --ignore-workspace",

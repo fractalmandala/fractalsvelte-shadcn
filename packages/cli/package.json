@@ -1,19 +1,25 @@
 {
-	"name": "shadcn-svelte",
-	"version": "1.8.2",
-	"description": "Add components to your apps.",
+	"name": "@fractaldesign/fractalsvelte-shadcn",
+	"version": "0.0.1",
+	"description": "Zero-Tailwind Svelte 5 component library CLI & utilities (pure CSS + Fractalstyler).",
 	"license": "MIT",
-	"author": {
-		"name": "huntabyte & CokaKoala",
-		"url": "https://twitter.com/huntabyte"
-	},
+	"author": "Fractalmandala",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/huntabyte/shadcn-svelte.git",
+		"url": "https://github.com/fractalmandala/fractalsvelte-shadcn.git",
 		"directory": "packages/cli"
 	},
+	"homepage": "https://github.com/fractalmandala/fractalsvelte-shadcn#readme",
+	"bugs": {
+		"url": "https://github.com/fractalmandala/fractalsvelte-shadcn/issues"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
 	"type": "module",
-	"bin": "./dist/index.mjs",
+	"bin": {
+		"fractalsvelte-shadcn": "./dist/index.mjs"
+	},
 	"exports": {
 		"./icons": {
 			"types": "./dist/icons/index.d.mts",
@@ -60,13 +66,15 @@
 		"dist"
 	],
 	"keywords": [
+		"fractalsvelte-shadcn",
+		"fractalstyler",
 		"components",
 		"ui",
-		"radix-ui",
-		"shadcn",
 		"svelte",
+		"svelte5",
 		"sveltekit",
-		"radix-svelte"
+		"bits-ui",
+		"pure-css"
 	],
 	"scripts": {
 		"dev": "tsdown --watch --sourcemap",

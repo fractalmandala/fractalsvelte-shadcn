@@ -1,12 +1,12 @@
 // Adapted from https://github.com/shadcn-ui/ui/tree/main/apps/v4/registry/config.ts
 
-import { iconLibraries, type IconLibrary, type IconLibraryName } from "shadcn-svelte/icons";
+import { iconLibraries, type IconLibrary, type IconLibraryName } from "@fractaldesign/fractalsvelte-shadcn/icons";
 import {
 	PRESET_BASE_COLOR_KEYS,
 	PRESET_CHART_COLORS,
 	PRESET_FONTS,
 	type PresetConfig,
-} from "shadcn-svelte/preset";
+} from "@fractaldesign/fractalsvelte-shadcn/preset";
 import { z } from "zod";
 import { fonts } from "./fonts.js";
 import { STYLES, type Style } from "./styles/index.js";

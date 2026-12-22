@@ -40,6 +40,6 @@ export const siteConfig = {
 	],
 	links: {
 		x: "https://x.com/huntabyte",
-		github: "https://github.com/huntabyte/shadcn-svelte",
+		github: "https://github.com/fractalmandala/fractalsvelte-shadcn",
 	},
 };
