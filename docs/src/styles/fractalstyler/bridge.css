@@ -1,0 +1,212 @@
+/*
+ * Fractalstyler ↔ shadcn-svelte token bridge & explicit prop axes.
+ *
+ * 1. Maps Fractalstyler variable names to shadcn-svelte's :root / .dark tokens
+ *    so dark mode and theme switching work automatically with zero visual drift.
+ * 2. Provides unlayered opt-in selectors for explicit `shape`, `size`, and
+ *    extended `variant` props so passing them always wins over default component
+ *    utilities, while omitting them preserves 100% of existing shadcn styling.
+ */
+
+:root {
+	/* Lightning CSS light-dark() guard + native color-scheme support */
+	--lightningcss-light: initial;
+	--lightningcss-dark: ;
+	color-scheme: light dark;
+
+	/* Surface & ink roles mapped to shadcn tokens */
+	--bg: var(--background);
+	--bg-surface: var(--card);
+	--bg-panel: var(--popover);
+	--bg-muted: var(--muted);
+	--text-primary: var(--foreground);
+	--text-secondary: var(--muted-foreground);
+	--text-muted: var(--muted-foreground);
+	--text-inverse: var(--primary-foreground);
+	--text-accent: var(--primary);
+	--white-fixed: oklch(1 0 0);
+
+	/* Interactive button & state roles */
+	--bg-button: var(--primary);
+	--bg-button-hover: color-mix(in oklab, var(--primary) 90%, transparent);
+	--bg-button-active: color-mix(in oklab, var(--primary) 82%, transparent);
+	--on-button: var(--primary-foreground);
+
+	--bg-button-secondary: var(--secondary);
+	--bg-button-secondary-hover: color-mix(in oklab, var(--secondary) 80%, transparent);
+	--bg-button-secondary-active: color-mix(in oklab, var(--secondary) 70%, transparent);
+	--on-button-secondary: var(--secondary-foreground);
+
+	--theme-color: var(--primary);
+	--theme-color-down: color-mix(in oklab, var(--primary) 86%, black);
+	--theme-color-up: color-mix(in oklab, var(--primary) 86%, white);
+	--on-theme: var(--primary-foreground);
+
+	--border-subtle: var(--border);
+	--border-strong: var(--input);
+	--state-hover: var(--accent);
+	--state-selected: var(--muted);
+
+	/* Semantic status tones (used by info / success / warning / danger variants) */
+	--fs-info: oklch(0.58 0.17 245);
+	--fs-info-fg: oklch(0.985 0 0);
+	--fs-info-soft: color-mix(in oklab, var(--fs-info) 14%, transparent);
+
+	--fs-success: oklch(0.56 0.16 150);
+	--fs-success-fg: oklch(0.985 0 0);
+	--fs-success-soft: color-mix(in oklab, var(--fs-success) 14%, transparent);
+
+	--fs-warning: oklch(0.72 0.16 75);
+	--fs-warning-fg: oklch(0.18 0.03 75);
+	--fs-warning-soft: color-mix(in oklab, var(--fs-warning) 18%, transparent);
+
+	--fs-danger: var(--destructive);
+	--fs-danger-fg: var(--destructive-foreground, oklch(0.985 0 0));
+	--fs-danger-soft: color-mix(in oklab, var(--destructive) 14%, transparent);
+
+	--fs-neutral: var(--muted);
+	--fs-neutral-fg: var(--foreground);
+}
+
+.dark {
+	--fs-info: oklch(0.68 0.16 245);
+	--fs-info-soft: color-mix(in oklab, var(--fs-info) 20%, transparent);
+	--fs-success: oklch(0.66 0.16 150);
+	--fs-success-soft: color-mix(in oklab, var(--fs-success) 20%, transparent);
+	--fs-warning: oklch(0.78 0.15 78);
+	--fs-warning-fg: oklch(0.16 0.02 78);
+	--fs-warning-soft: color-mix(in oklab, var(--fs-warning) 22%, transparent);
+	--fs-danger-soft: color-mix(in oklab, var(--destructive) 22%, transparent);
+}
+
+/* Display rules on slots must never unhide a part hidden by its component. */
+[data-slot][hidden]:not([hidden="until-found"]) {
+	display: none;
+}
+
+/* --- Explicit `shape` prop axis (unlayered so it overrides default radius) --- */
+[data-shape="rect"] {
+	border-radius: 0px;
+}
+[data-shape="mincurved"] {
+	border-radius: var(--fs-radius-sm, 3px);
+}
+[data-shape="modern"] {
+	border-radius: var(--fs-radius-md, 6px);
+}
+[data-shape="curved"] {
+	border-radius: var(--fs-radius-bs, 12px);
+}
+[data-shape="round"] {
+	border-radius: var(--fs-radius-full, 9999px);
+}
+
+/* --- Explicit extended `size` prop axis (Fractalstyler height ladder) --- */
+[data-fs-size="h-xs"] {
+	height: var(--h-xs, 12px);
+	padding-inline: var(--space-xs, 0.25rem);
+	font-size: 0.6875rem;
+}
+[data-fs-size="h-sm"] {
+	height: var(--h-sm, 16px);
+	padding-inline: var(--space-xs, 0.25rem);
+	font-size: 0.75rem;
+}
+[data-fs-size="h-md"] {
+	height: var(--h-md, 20px);
+	padding-inline: var(--space-sm, 0.5rem);
+	font-size: 0.75rem;
+}
+[data-fs-size="h-bs"] {
+	height: var(--h-bs, 27px);
+	padding-inline: var(--space-sm, 0.5rem);
+	font-size: 0.8125rem;
+}
+[data-fs-size="h-lg"] {
+	height: var(--h-lg, 32px);
+	padding-inline: var(--space-md, 0.75rem);
+	font-size: 0.875rem;
+}
+[data-fs-size="h-xl"] {
+	height: var(--h-xl, 40px);
+	padding-inline: var(--space-bs, 1rem);
+	font-size: 0.875rem;
+}
+[data-fs-size="h-2xl"] {
+	height: var(--h-2xl, 48px);
+	padding-inline: var(--space-lg, 1.25rem);
+	font-size: 1rem;
+}
+[data-fs-size="h-3xl"] {
+	height: var(--h-3xl, 64px);
+	padding-inline: var(--space-xl, 1.5rem);
+	font-size: 1.125rem;
+}
+[data-icon-only="true"] {
+	padding-inline: 0;
+	aspect-ratio: 1 / 1;
+}
+
+/* --- Explicit extended `variant` prop axis (Fractalstyler semantic variants) --- */
+[data-fs-variant="themed"] {
+	background-color: var(--theme-color);
+	border-color: var(--theme-color);
+	color: var(--on-theme);
+}
+[data-fs-variant="themed"]:hover {
+	background-color: var(--theme-color-down);
+}
+
+[data-fs-variant="soft"] {
+	background-color: color-mix(in oklab, var(--primary) 12%, transparent);
+	border-color: transparent;
+	color: var(--primary);
+}
+[data-fs-variant="soft"]:hover {
+	background-color: color-mix(in oklab, var(--primary) 18%, transparent);
+}
+
+[data-fs-variant="info"] {
+	background-color: var(--fs-info-soft);
+	border-color: color-mix(in oklab, var(--fs-info) 30%, transparent);
+	color: var(--fs-info);
+}
+[data-fs-variant="info"]:hover {
+	background-color: color-mix(in oklab, var(--fs-info) 22%, transparent);
+}
+
+[data-fs-variant="success"] {
+	background-color: var(--fs-success-soft);
+	border-color: color-mix(in oklab, var(--fs-success) 30%, transparent);
+	color: var(--fs-success);
+}
+[data-fs-variant="success"]:hover {
+	background-color: color-mix(in oklab, var(--fs-success) 22%, transparent);
+}
+
+[data-fs-variant="warning"] {
+	background-color: var(--fs-warning-soft);
+	border-color: color-mix(in oklab, var(--fs-warning) 35%, transparent);
+	color: var(--fs-warning);
+}
+[data-fs-variant="warning"]:hover {
+	background-color: color-mix(in oklab, var(--fs-warning) 26%, transparent);
+}
+
+[data-fs-variant="danger"] {
+	background-color: var(--fs-danger-soft);
+	border-color: color-mix(in oklab, var(--fs-danger) 30%, transparent);
+	color: var(--fs-danger);
+}
+[data-fs-variant="danger"]:hover {
+	background-color: color-mix(in oklab, var(--fs-danger) 22%, transparent);
+}
+
+[data-fs-variant="neutral"] {
+	background-color: var(--fs-neutral);
+	border-color: var(--border);
+	color: var(--fs-neutral-fg);
+}
+[data-fs-variant="neutral"]:hover {
+	background-color: var(--accent);
+}

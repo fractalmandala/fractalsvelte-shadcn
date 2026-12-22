@@ -1,0 +1,3 @@
+/* Pure CSS entrypoint — zero Tailwind runtime or build dependency */
+@import "@fontsource-variable/figtree/index.css";
+@import "./styles/utilities.css";

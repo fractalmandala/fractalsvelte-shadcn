@@ -1,0 +1,9 @@
+/* Pure CSS entrypoint — zero Tailwind runtime or build dependency */
+@layer properties, fractalstyler, theme, tokens, base, components, types, utilities;
+
+@import "@fontsource-variable/geist/index.css";
+@import "@fontsource-variable/geist-mono/index.css";
+
+@import "./styles/utilities.css";
+@import "./styles/fractalstyler/index.css";
+@import "./lib/styles/typeset.css";

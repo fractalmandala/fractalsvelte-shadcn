@@ -1,0 +1,19 @@
+/*
+ * Fractalstyler CSS layers ported into shadcn-svelte-main.
+ *
+ * Cascade order: properties -> theme -> base -> fractalstyler -> components -> types -> utilities.
+ * Keeping Fractalstyler's structural layers inside `layer(fractalstyler)` guarantees
+ * zero overrides of existing shadcn utility classes (Priority 1: retain look/UI/behaviors),
+ * while making Fractalstyler's layout, spacing, shape, elevation, motion, and token bridge
+ * available across the entire project.
+ */
+@layer properties, fractalstyler, theme, tokens, base, components, types, utilities;
+
+@import "./gaps-pads-margins.css" layer(fractalstyler);
+@import "./shapes-sizes.css" layer(fractalstyler);
+@import "./containers.css" layer(fractalstyler);
+@import "./border-elevation-focus.css" layer(fractalstyler);
+@import "./motion-animation.css" layer(fractalstyler);
+@import "./component-props.css";
+@import "./types.css";
+@import "./bridge.css";
