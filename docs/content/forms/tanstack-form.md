@@ -313,7 +313,7 @@ export class FormControlState {
 ```svelte showLineNumbers title="src/lib/components/ui/form/form-field.svelte"
 <script lang="ts" generics="TFormData, TName extends DeepKeys<TFormData>">
   import { createField, type DeepKeys } from "@tanstack/svelte-form";
-  import { Field } from "$lib/components/ui/field/index.js";
+  import { Field } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChildren } from "$lib/utils.js";
   import {
     FormFieldState,
@@ -384,7 +384,7 @@ export class FormControlState {
 
 ```svelte showLineNumbers title="src/lib/components/ui/form/form-label.svelte"
 <script lang="ts">
-  import { FieldLabel } from "$lib/components/ui/field/index.js";
+  import { FieldLabel } from "@fractaldesign/fractalsvelte-shadcn/field";
   import { FormControlState } from "./context.svelte.js";
   import type { ComponentProps } from "svelte";
 
@@ -406,7 +406,7 @@ export class FormControlState {
 
 ```svelte showLineNumbers title="src/lib/components/ui/form/form-description.svelte"
 <script lang="ts">
-  import { FieldDescription } from "$lib/components/ui/field/index.js";
+  import { FieldDescription } from "@fractaldesign/fractalsvelte-shadcn/field";
   import { FormDescriptionState } from "./context.svelte.js";
   import type { ComponentProps } from "svelte";
 
@@ -430,7 +430,7 @@ export class FormControlState {
 
 ```svelte showLineNumbers title="src/lib/components/ui/form/form-field-errors.svelte"
 <script lang="ts">
-  import { FieldError } from "$lib/components/ui/field/index.js";
+  import { FieldError } from "@fractaldesign/fractalsvelte-shadcn/field";
   import { FormFieldState } from "./context.svelte.js";
   import type { ComponentProps } from "svelte";
 
@@ -459,7 +459,7 @@ export class FormControlState {
 ```svelte showLineNumbers title="src/lib/components/ui/form/form-fieldset.svelte"
 <script lang="ts" generics="TFormData, TName extends DeepKeys<TFormData>">
   import { createField, type DeepKeys } from "@tanstack/svelte-form";
-  import { FieldSet } from "$lib/components/ui/field/index.js";
+  import { FieldSet } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChildren } from "$lib/utils.js";
   import {
     FormFieldState,
@@ -506,7 +506,7 @@ export class FormControlState {
 `Form.Legend` is `Field.Legend` re-exported, so the legend of a `Form.Fieldset` is available under the same name as in the other form guides.
 
 ```ts showLineNumbers title="src/lib/components/ui/form/index.ts"
-import { FieldLegend as Legend } from "$lib/components/ui/field/index.js";
+import { FieldLegend as Legend } from "@fractaldesign/fractalsvelte-shadcn/field";
 import Control from "./form-control.svelte";
 import Description from "./form-description.svelte";
 import FieldErrors from "./form-field-errors.svelte";
@@ -588,12 +588,12 @@ We can now build the form using the `Form` components and the `Field` components
 <script lang="ts">
   import { createForm } from "@tanstack/svelte-form";
   import { toast } from "svelte-sonner";
-  import * as Form from "$lib/components/ui/form/index.js";
-  import * as Card from "$lib/components/ui/card/index.js";
-  import * as Field from "$lib/components/ui/field/index.js";
-  import * as InputGroup from "$lib/components/ui/input-group/index.js";
-  import { Button } from "$lib/components/ui/button/index.js";
-  import { Input } from "$lib/components/ui/input/index.js";
+  import * as Form from "@fractaldesign/fractalsvelte-shadcn/form";
+  import * as Card from "@fractaldesign/fractalsvelte-shadcn/card";
+  import * as Field from "@fractaldesign/fractalsvelte-shadcn/field";
+  import * as InputGroup from "@fractaldesign/fractalsvelte-shadcn/input-group";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
+  import { Input } from "@fractaldesign/fractalsvelte-shadcn/input";
   import { formSchema } from "./schema";
 
   const form = createForm(() => ({

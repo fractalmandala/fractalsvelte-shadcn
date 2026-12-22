@@ -59,7 +59,7 @@ Add your first component. Here's an example of a simple `<HelloWorld />` compone
 
 ```svelte title="registry/hello-world/hello-world.svelte" showLineNumbers
 <script lang="ts">
-  import { Button } from "$lib/components/ui/button/index.js";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 </script>
 
 <Button>Hello World</Button>

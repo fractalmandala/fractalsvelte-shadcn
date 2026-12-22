@@ -28,8 +28,8 @@ Terminal is built with the [Trace](/docs/components/trace) and [Code Block](/doc
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as CodeBlock from "$lib/components/ui/code-block/index.js";
-  import * as Trace from "$lib/components/ui/trace/index.js";
+  import * as CodeBlock from "@fractaldesign/fractalsvelte-shadcn/code-block";
+  import * as Trace from "@fractaldesign/fractalsvelte-shadcn/trace";
 </script>
 ```
 

@@ -3,7 +3,7 @@ title: Textarea
 description: Displays a form textarea or a component that looks like a textarea.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/textarea
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/textarea
 ---
 
 <script>
@@ -50,7 +50,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import { Textarea } from "$lib/components/ui/textarea/index.js";
+  import { Textarea } from "@fractaldesign/fractalsvelte-shadcn/textarea";
 </script>
 ```
 

@@ -3,7 +3,7 @@ title: Attachment
 description: Displays a file or image attachment with media, metadata, upload state, and actions.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/attachment
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/attachment
 ---
 
 <script>
@@ -59,7 +59,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import * as Attachment from "$lib/components/ui/attachment/index.js";
+  import * as Attachment from "@fractaldesign/fractalsvelte-shadcn/attachment";
 </script>
 ```
 

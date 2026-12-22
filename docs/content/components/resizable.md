@@ -3,7 +3,7 @@ title: Resizable
 description: Accessible resizable panel groups and layouts with keyboard support.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/resizable
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/resizable
   doc: https://www.paneforge.com
   api: https://www.paneforge.com/docs/components/pane-group
 ---
@@ -64,7 +64,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Resizable from "$lib/components/ui/resizable/index.js";
+  import * as Resizable from "@fractaldesign/fractalsvelte-shadcn/resizable";
 </script>
 ```
 

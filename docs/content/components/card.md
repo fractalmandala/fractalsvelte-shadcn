@@ -3,7 +3,7 @@ title: Card
 description: Displays a card with header, content, and footer.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/card
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/card
 ---
 
 <script>
@@ -50,7 +50,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Card from "$lib/components/ui/card/index.js";
+  import * as Card from "@fractaldesign/fractalsvelte-shadcn/card";
 </script>
 ```
 

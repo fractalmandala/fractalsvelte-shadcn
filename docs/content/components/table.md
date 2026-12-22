@@ -3,7 +3,7 @@ title: Table
 description: A responsive table component.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/table
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/table
 ---
 
 <script>
@@ -50,7 +50,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Table from "$lib/components/ui/table/index.js";
+  import * as Table from "@fractaldesign/fractalsvelte-shadcn/table";
 </script>
 ```
 

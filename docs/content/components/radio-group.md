@@ -3,7 +3,7 @@ title: Radio Group
 description: A set of checkable buttons—known as radio buttons—where no more than one of the buttons can be checked at a time.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/radio-group
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/radio-group
   doc: https://bits-ui.com/docs/components/radio-group
   api: https://bits-ui.com/docs/components/radio-group#api-reference
 ---
@@ -60,8 +60,8 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import { Label } from "$lib/components/ui/label/index.js";
-  import * as RadioGroup from "$lib/components/ui/radio-group/index.js";
+  import { Label } from "@fractaldesign/fractalsvelte-shadcn/label";
+  import * as RadioGroup from "@fractaldesign/fractalsvelte-shadcn/radio-group";
 </script>
 ```
 

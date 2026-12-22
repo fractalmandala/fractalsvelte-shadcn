@@ -26,8 +26,8 @@ Model Selector is built with the [Dropdown Menu](/docs/components/dropdown-menu)
 <script lang="ts">
   import ArrowUpIcon from "@lucide/svelte/icons/arrow-up";
   import ChevronDownIcon from "@lucide/svelte/icons/chevron-down";
-  import * as DropdownMenu from "$lib/components/ui/dropdown-menu/index.js";
-  import * as InputGroup from "$lib/components/ui/input-group/index.js";
+  import * as DropdownMenu from "@fractaldesign/fractalsvelte-shadcn/dropdown-menu";
+  import * as InputGroup from "@fractaldesign/fractalsvelte-shadcn/input-group";
 </script>
 ```
 

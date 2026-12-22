@@ -3,7 +3,7 @@ title: Spinner
 description: An indicator that can be used to show a loading state.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/spinner
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/spinner
 ---
 
 <script>
@@ -58,7 +58,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import { Spinner } from "$lib/components/ui/spinner/index.js";
+  import { Spinner } from "@fractaldesign/fractalsvelte-shadcn/spinner";
 </script>
 ```
 

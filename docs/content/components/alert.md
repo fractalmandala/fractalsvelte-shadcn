@@ -3,7 +3,7 @@ title: Alert
 description: Displays a callout for user attention.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/alert
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/alert
 ---
 
 <script>
@@ -50,7 +50,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Alert from "$lib/components/ui/alert/index.js";
+  import * as Alert from "@fractaldesign/fractalsvelte-shadcn/alert";
 </script>
 ```
 

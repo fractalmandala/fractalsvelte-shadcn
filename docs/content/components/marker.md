@@ -3,7 +3,7 @@ title: Marker
 description: Displays an inline status, system note, bordered row, or labeled separator in a conversation.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/marker
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/marker
 ---
 
 <script>
@@ -52,7 +52,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Marker from "$lib/components/ui/marker/index.js";
+  import * as Marker from "@fractaldesign/fractalsvelte-shadcn/marker";
 </script>
 ```
 
@@ -161,7 +161,7 @@ Turn a marker into a link or button with the `child` snippet on `Marker.Root`.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Marker from "$lib/components/ui/marker/index.js";
+  import * as Marker from "@fractaldesign/fractalsvelte-shadcn/marker";
 </script>
 
 <Marker.Root>

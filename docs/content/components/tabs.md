@@ -3,7 +3,7 @@ title: Tabs
 description: A set of layered sections of content—known as tab panels—that are displayed one at a time.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/tabs
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/tabs
   doc: https://bits-ui.com/docs/components/tabs
   api: https://bits-ui.com/docs/components/tabs#api-reference
 ---
@@ -60,7 +60,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Tabs from "$lib/components/ui/tabs/index.js";
+  import * as Tabs from "@fractaldesign/fractalsvelte-shadcn/tabs";
 </script>
 ```
 

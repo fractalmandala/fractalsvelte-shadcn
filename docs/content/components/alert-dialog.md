@@ -3,7 +3,7 @@ title: Alert Dialog
 description: A modal dialog that interrupts the user with important content and expects a response.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/alert-dialog
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/alert-dialog
   doc: https://bits-ui.com/docs/components/alert-dialog
   api: https://bits-ui.com/docs/components/alert-dialog#api-reference
 ---
@@ -60,8 +60,8 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as AlertDialog from "$lib/components/ui/alert-dialog/index.js";
-  import { buttonVariants } from "$lib/components/ui/button/index.js";
+  import * as AlertDialog from "@fractaldesign/fractalsvelte-shadcn/alert-dialog";
+  import { buttonVariants } from "@fractaldesign/fractalsvelte-shadcn/button";
 </script>
 ```
 

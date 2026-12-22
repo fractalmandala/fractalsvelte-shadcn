@@ -3,7 +3,7 @@ title: Pagination
 description: Pagination with page navigation, next and previous links.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/pagination
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/pagination
   doc: https://bits-ui.com/docs/components/pagination
   api: https://bits-ui.com/docs/components/pagination#api-reference
 ---
@@ -60,7 +60,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Pagination from "$lib/components/ui/pagination/index.js";
+  import * as Pagination from "@fractaldesign/fractalsvelte-shadcn/pagination";
 </script>
 ```
 

@@ -3,7 +3,7 @@ title: Navigation Menu
 description: A collection of links for navigating websites.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/navigation-menu
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/navigation-menu
   doc: https://bits-ui.com/docs/components/navigation-menu
   api: https://bits-ui.com/docs/components/navigation-menu#api-reference
 ---
@@ -55,7 +55,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as NavigationMenu from "$lib/components/ui/navigation-menu/index.js";
+  import * as NavigationMenu from "@fractaldesign/fractalsvelte-shadcn/navigation-menu";
 </script>
 ```
 
@@ -78,8 +78,8 @@ Use the `href` prop on `NavigationMenu.Link` to render a link. You can style it 
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as NavigationMenu from "$lib/components/ui/navigation-menu/index.js";
-  import { navigationMenuTriggerStyle } from "$lib/components/ui/navigation-menu/navigation-menu-trigger.svelte";
+  import * as NavigationMenu from "@fractaldesign/fractalsvelte-shadcn/navigation-menu";
+  import { navigationMenuTriggerStyle } from "@fractaldesign/fractalsvelte-shadcn/navigation-menu";
 </script>
 
 <NavigationMenu.Item>

@@ -3,7 +3,7 @@ title: Tooltip
 description: A popup that displays information related to an element when the element receives keyboard focus or the mouse hovers over it.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/tooltip
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/tooltip
   doc: https://bits-ui.com/docs/components/tooltip
   api: https://bits-ui.com/docs/components/tooltip#api-reference
 ---
@@ -62,7 +62,7 @@ The `Tooltip.Provider` component should be placed once in your root layout, wrap
 
 ```svelte title="src/routes/+layout.svelte" showLineNumbers
 <script lang="ts">
-  import * as Tooltip from "$lib/components/ui/tooltip/index.js";
+  import * as Tooltip from "@fractaldesign/fractalsvelte-shadcn/tooltip";
 
   let { children } = $props();
 </script>
@@ -78,7 +78,7 @@ Then use tooltips anywhere in your app:
 
 ```svelte
 <script lang="ts">
-  import * as Tooltip from "$lib/components/ui/tooltip/index.js";
+  import * as Tooltip from "@fractaldesign/fractalsvelte-shadcn/tooltip";
 </script>
 
 <Tooltip.Root>

@@ -2,7 +2,7 @@
 title: Badge
 description: Displays a badge or a component that looks like a badge.
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/badge
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/badge
 ---
 
 <script>
@@ -49,7 +49,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import { Badge } from "$lib/components/ui/badge/index.js";
+  import { Badge } from "@fractaldesign/fractalsvelte-shadcn/badge";
 </script>
 ```
 

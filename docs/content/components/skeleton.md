@@ -3,7 +3,7 @@ title: Skeleton
 description: Use to show a placeholder while content is loading.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/skeleton
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/skeleton
 ---
 
 <script>
@@ -50,7 +50,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import { Skeleton } from "$lib/components/ui/skeleton/index.js";
+  import { Skeleton } from "@fractaldesign/fractalsvelte-shadcn/skeleton";
 </script>
 ```
 

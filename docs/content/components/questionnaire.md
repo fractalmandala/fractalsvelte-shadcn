@@ -3,7 +3,7 @@ title: Questionnaire
 description: A multi-step questionnaire with single-choice, multiple-choice, freeform, and skippable questions.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/questionnaire
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/questionnaire
 ---
 
 <script>
@@ -58,7 +58,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Questionnaire from "$lib/components/ui/questionnaire/index.js";
+  import * as Questionnaire from "@fractaldesign/fractalsvelte-shadcn/questionnaire";
 
   const items = [
     {

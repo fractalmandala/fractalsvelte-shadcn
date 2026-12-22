@@ -27,9 +27,9 @@ Message is built with the [Message](/docs/components/message), [Bubble](/docs/co
 ```svelte showLineNumbers
 <script lang="ts">
   import CopyIcon from "@lucide/svelte/icons/copy";
-  import * as Bubble from "$lib/components/ui/bubble/index.js";
-  import { Button } from "$lib/components/ui/button/index.js";
-  import * as Message from "$lib/components/ui/message/index.js";
+  import * as Bubble from "@fractaldesign/fractalsvelte-shadcn/bubble";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
+  import * as Message from "@fractaldesign/fractalsvelte-shadcn/message";
 </script>
 ```
 

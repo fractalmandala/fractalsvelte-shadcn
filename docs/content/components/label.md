@@ -3,7 +3,7 @@ title: Label
 description: Renders an accessible label associated with controls.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/label
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/label
   doc: https://bits-ui.com/docs/components/label
   api: https://bits-ui.com/docs/components/label#api-reference
 ---
@@ -67,7 +67,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import { Label } from "$lib/components/ui/label/index.js";
+  import { Label } from "@fractaldesign/fractalsvelte-shadcn/label";
 </script>
 ```
 

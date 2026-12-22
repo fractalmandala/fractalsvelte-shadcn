@@ -3,7 +3,7 @@ title: Kbd
 description: Used to display textual user input from keyboard.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/kbd
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/kbd
 ---
 
 <script>
@@ -50,7 +50,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import * as Kbd from "$lib/components/ui/kbd/index.js";
+  import * as Kbd from "@fractaldesign/fractalsvelte-shadcn/kbd";
 </script>
 ```
 

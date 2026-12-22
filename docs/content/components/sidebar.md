@@ -3,7 +3,7 @@ title: Sidebar
 description: A composable, themeable and customizable sidebar component.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/sidebar
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/sidebar
 ---
 
 <script>
@@ -58,7 +58,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers title="src/routes/+layout.svelte"
 <script lang="ts">
-  import * as Sidebar from "$lib/components/ui/sidebar/index.js";
+  import * as Sidebar from "@fractaldesign/fractalsvelte-shadcn/sidebar";
   import AppSidebar from "$lib/components/app-sidebar.svelte";
 
   let { children } = $props();
@@ -75,7 +75,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers title="src/lib/components/app-sidebar.svelte"
 <script lang="ts">
-  import * as Sidebar from "$lib/components/ui/sidebar/index.js";
+  import * as Sidebar from "@fractaldesign/fractalsvelte-shadcn/sidebar";
 </script>
 
 <Sidebar.Root>
@@ -184,7 +184,7 @@ The `useSidebar` function is used to control the sidebar. It returns a reactive 
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import { useSidebar } from "$lib/components/ui/sidebar/index.js";
+  import { useSidebar } from "@fractaldesign/fractalsvelte-shadcn/sidebar";
 
   const sidebar = useSidebar();
 
@@ -414,7 +414,7 @@ Use the `Sidebar.Trigger` component to render a button that toggles the sidebar.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import { useSidebar } from "$lib/components/ui/sidebar/index.js";
+  import { useSidebar } from "@fractaldesign/fractalsvelte-shadcn/sidebar";
 
   const sidebar = useSidebar();
 </script>
@@ -443,7 +443,7 @@ Use `bind:open` to control the sidebar.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Sidebar from "$lib/components/ui/sidebar/index.js";
+  import * as Sidebar from "@fractaldesign/fractalsvelte-shadcn/sidebar";
 
   let open = $state(false);
 </script>

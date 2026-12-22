@@ -3,7 +3,7 @@ title: Code Block
 description: Displays code, terminal output and diffs with an optional header, line numbers and a copy button.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/main/docs/src/lib/registry/ui/code-block
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/code-block
 ---
 
 <script>
@@ -72,7 +72,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as CodeBlock from "$lib/components/ui/code-block/index.js";
+  import * as CodeBlock from "@fractaldesign/fractalsvelte-shadcn/code-block";
 </script>
 ```
 
@@ -416,7 +416,7 @@ export async function load() {
 
 ```svelte showLineNumbers title="src/routes/+page.svelte"
 <script lang="ts">
-  import * as CodeBlock from "$lib/components/ui/code-block/index.js";
+  import * as CodeBlock from "@fractaldesign/fractalsvelte-shadcn/code-block";
 
   let { data } = $props();
 </script>
@@ -455,7 +455,7 @@ The `code` component gets `incomplete`, which is `true` until the closing fence 
 ```svelte showLineNumbers title="markdown-code-block.svelte"
 <script lang="ts">
   import { useHighlightedCode } from "$lib/hooks/use-highlighted-code.svelte.js";
-  import * as CodeBlock from "$lib/components/ui/code-block/index.js";
+  import * as CodeBlock from "@fractaldesign/fractalsvelte-shadcn/code-block";
 
   let {
     token,

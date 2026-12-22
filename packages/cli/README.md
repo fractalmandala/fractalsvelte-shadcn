@@ -1,6 +1,6 @@
-# fractalsvelte-shadcn CLI (forked from shadcn-svelte)
+# @fractaldesign/fractalsvelte-shadcn-cli
 
-A CLI for adding `fractalsvelte-shadcn` / shadcn Svelte 5 components to your project without a Tailwind runtime dependency.
+CLI and utilities for [`@fractaldesign/fractalsvelte-shadcn`](https://www.npmjs.com/package/@fractaldesign/fractalsvelte-shadcn) ([GitHub](https://github.com/fractalmandala/fractalsvelte-shadcn)) — forked from `shadcn-svelte`, zero Tailwind runtime dependency.
 
 ## Usage
 

@@ -3,7 +3,7 @@ title: Slider
 description: An input where the user selects a value from within a given range.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/slider
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/slider
   doc: https://bits-ui.com/docs/components/slider
   api: https://bits-ui.com/docs/components/slider#api-reference
 ---
@@ -60,7 +60,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import { Slider } from "$lib/components/ui/slider/index.js";
+  import { Slider } from "@fractaldesign/fractalsvelte-shadcn/slider";
   let value = $state(33);
 </script>
 ```

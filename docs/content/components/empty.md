@@ -3,7 +3,7 @@ title: Empty
 description: Use the Empty component to display an empty state.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/empty
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/empty
 ---
 
 <script>
@@ -50,7 +50,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import * as Empty from "$lib/components/ui/empty/index.js";
+  import * as Empty from "@fractaldesign/fractalsvelte-shadcn/empty";
   import FolderCodeIcon from "@tabler/icons-svelte/icons/folder-code";
 </script>
 ```

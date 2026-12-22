@@ -8,7 +8,7 @@ description: Re-usable Svelte 5 components built with Bits UI, pure CSS, and Fra
   import Callout from '$lib/components/callout.svelte';
 </script>
 
-**fractalsvelte-shadcn** is a zero-Tailwind [Svelte 5](https://svelte.dev) component library and design system forked from [shadcn-svelte](https://www.shadcn-svelte.com) (the community port of [shadcn/ui](https://ui.shadcn.com)), rebuilt on pure standard CSS, [Fractalstyler](https://github.com/fractalmandala/fractalstyler) layers, and unified `variant`, `size`, and `shape` props ported from `@fractaldesign/fractalsvelte-ui`.
+**[@fractaldesign/fractalsvelte-shadcn](https://www.npmjs.com/package/@fractaldesign/fractalsvelte-shadcn)** ([GitHub](https://github.com/fractalmandala/fractalsvelte-shadcn)) is a zero-Tailwind [Svelte 5](https://svelte.dev) component library and design system forked from [shadcn-svelte](https://www.shadcn-svelte.com) (the community port of [shadcn/ui](https://ui.shadcn.com)), rebuilt on pure standard CSS, [Fractalstyler](https://github.com/fractalmandala/fractalstyler) layers, and unified `variant`, `size`, and `shape` props ported from `@fractaldesign/fractalsvelte-ui`.
 
 **This is not a traditional black-box library. It is how you build your component library — without Tailwind.**
 

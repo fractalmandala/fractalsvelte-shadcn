@@ -3,7 +3,7 @@ title: Calendar
 description: A calendar component that allows users to select a date or a range of dates.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/calendar
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/calendar
   doc: https://bits-ui.com/docs/components/calendar
   api: https://bits-ui.com/docs/components/calendar#api-reference
 ---
@@ -61,7 +61,7 @@ Copy and paste the following code into your project.
 ```svelte showLineNumbers
 <script lang="ts">
   import { getLocalTimeZone, today } from "@internationalized/date";
-  import { Calendar } from "$lib/components/ui/calendar/index.js";
+  import { Calendar } from "@fractaldesign/fractalsvelte-shadcn/calendar";
 
   let value = $state(today(getLocalTimeZone()));
 </script>

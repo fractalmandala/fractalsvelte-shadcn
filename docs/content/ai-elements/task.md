@@ -41,7 +41,7 @@ Task is built with the [Trace](/docs/components/trace) component.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Trace from "$lib/components/ui/trace/index.js";
+  import * as Trace from "@fractaldesign/fractalsvelte-shadcn/trace";
 </script>
 ```
 

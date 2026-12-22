@@ -3,7 +3,7 @@ title: Input
 description: A text input component for forms and user data entry with built-in styling and accessibility features.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/input
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/input
 ---
 
 <script>
@@ -50,7 +50,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import { Input } from "$lib/components/ui/input/index.js";
+  import { Input } from "@fractaldesign/fractalsvelte-shadcn/input";
 </script>
 ```
 

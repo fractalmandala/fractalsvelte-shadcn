@@ -6,68 +6,40 @@ description: How to setup fractalsvelte-shadcn in a SvelteKit project.
 <script>
 	import * as Alert from "$lib/registry/ui/alert/index.js";
 	import Steps from "$lib/components/steps.svelte";
-	import PMCreate from "$lib/components/pm-create.svelte";
-	import PMExecute from "$lib/components/pm-execute.svelte";
 	import PMInstall from "$lib/components/pm-install.svelte";
-	import PMAddComp from "$lib/components/pm-add-comp.svelte";
 </script>
 
 <Steps>
 
-### Create project
+### Install the package
 
-Use the SvelteKit CLI to create a new Svelte 5 project (no Tailwind add-on required — `fractalsvelte-shadcn` ships pure CSS):
+Install `@fractaldesign/fractalsvelte-shadcn` from [npm](https://www.npmjs.com/package/@fractaldesign/fractalsvelte-shadcn):
 
-<PMExecute command="sv create my-app" />
+<PMInstall command="@fractaldesign/fractalsvelte-shadcn" />
 
-### Setup path aliases
+### Import the pure CSS stylesheet
 
-If you are not using the default alias `$lib`, you'll need to update your `svelte.config.js` file to include those aliases.
+Import `@fractaldesign/fractalsvelte-shadcn/styles` once in your root layout (`src/routes/+layout.svelte`):
 
-```ts title="svelte.config.js" {6} showLineNumbers
-const config = {
-  // ... other config
-  kit: {
-    // ... other config
-    alias: {
-      "@/*": "./path/to/lib/*",
-    },
-  },
-};
+```svelte title="src/routes/+layout.svelte" showLineNumbers
+<script lang="ts">
+  import "@fractaldesign/fractalsvelte-shadcn/styles";
+  let { children } = $props();
+</script>
+
+{@render children()}
 ```
 
-### Run the CLI
+### Use components
 
-<PMExecute command="shadcn-svelte@latest init" />
-
-### Configure components.json
-
-You will be asked a few questions to configure `components.json`:
-
-```txt showLineNumbers
-Which base color would you like to use? › Slate
-Where is your global CSS file? (this file will be overwritten) › src/routes/layout.css
-Configure the import alias for lib: › $lib
-Configure the import alias for components: › $lib/components
-Configure the import alias for utils: › $lib/utils
-Configure the import alias for hooks: › $lib/hooks
-Configure the import alias for ui: › $lib/components/ui
-```
-
-### That's it
-
-You can now start adding components to your project.
-
-<PMAddComp name="button" />
-
-The command above will add the `Button` component to your project. You can then import it like this:
+Import any component from `@fractaldesign/fractalsvelte-shadcn/<component>` and customize `variant`, `size`, `shape`, or `class`:
 
 ```svelte {2,5} showLineNumbers
 <script lang="ts">
-  import { Button } from "$lib/components/ui/button/index.js";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 </script>
 
-<Button>Click me</Button>
+<Button variant="themed" size="lg" shape="modern">Click me</Button>
 ```
 
 </Steps>

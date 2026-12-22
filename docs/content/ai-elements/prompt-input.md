@@ -26,7 +26,7 @@ Prompt Input is built with the [Input Group](/docs/components/input-group), [Att
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as InputGroup from "$lib/components/ui/input-group/index.js";
+  import * as InputGroup from "@fractaldesign/fractalsvelte-shadcn/input-group";
 </script>
 ```
 

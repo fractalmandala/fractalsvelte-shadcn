@@ -26,7 +26,7 @@ Suggestion is built with the [Button](/docs/components/button) component.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import { Button } from "$lib/components/ui/button/index.js";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 </script>
 ```
 

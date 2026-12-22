@@ -219,7 +219,7 @@ export class FormControlState {
     type RequiredPath,
     type ValidPath,
   } from "@formisch/svelte";
-  import { Field } from "$lib/components/ui/field/index.js";
+  import { Field } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChildren } from "$lib/utils.js";
   import { FormFieldState } from "./context.svelte.js";
   import type { ComponentProps, Snippet } from "svelte";
@@ -291,7 +291,7 @@ Set `custom` when the control isn't a native `input`, `textarea`, or `select`, s
 
 ```svelte title="src/lib/components/ui/form/form-label.svelte" showLineNumbers
 <script lang="ts">
-  import { FieldLabel } from "$lib/components/ui/field/index.js";
+  import { FieldLabel } from "@fractaldesign/fractalsvelte-shadcn/field";
   import { FormControlState } from "./context.svelte.js";
   import type { ComponentProps } from "svelte";
 
@@ -313,7 +313,7 @@ Set `custom` when the control isn't a native `input`, `textarea`, or `select`, s
 
 ```svelte title="src/lib/components/ui/form/form-description.svelte" showLineNumbers
 <script lang="ts">
-  import { FieldDescription } from "$lib/components/ui/field/index.js";
+  import { FieldDescription } from "@fractaldesign/fractalsvelte-shadcn/field";
   import { FormDescriptionState } from "./context.svelte.js";
   import type { ComponentProps } from "svelte";
 
@@ -337,7 +337,7 @@ Set `custom` when the control isn't a native `input`, `textarea`, or `select`, s
 
 ```svelte title="src/lib/components/ui/form/form-field-errors.svelte" showLineNumbers
 <script lang="ts">
-  import { FieldError } from "$lib/components/ui/field/index.js";
+  import { FieldError } from "@fractaldesign/fractalsvelte-shadcn/field";
   import { FormFieldState } from "./context.svelte.js";
   import type { ComponentProps } from "svelte";
 
@@ -374,7 +374,7 @@ Set `custom` when the control isn't a native `input`, `textarea`, or `select`, s
     type RequiredPath,
     type ValidPath,
   } from "@formisch/svelte";
-  import { FieldSet } from "$lib/components/ui/field/index.js";
+  import { FieldSet } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChildren } from "$lib/utils.js";
   import { FormFieldState } from "./context.svelte.js";
   import type { ComponentProps, Snippet } from "svelte";
@@ -417,7 +417,7 @@ Set `custom` when the control isn't a native `input`, `textarea`, or `select`, s
 
 ```ts title="src/lib/components/ui/form/index.ts" showLineNumbers
 import { Form as Root } from "@formisch/svelte";
-import { FieldLegend as Legend } from "$lib/components/ui/field/index.js";
+import { FieldLegend as Legend } from "@fractaldesign/fractalsvelte-shadcn/field";
 import Control from "./form-control.svelte";
 import Description from "./form-description.svelte";
 import FieldErrors from "./form-field-errors.svelte";
@@ -487,12 +487,12 @@ We can now build the form using the `Form` components.
 <script lang="ts">
   import * as v from "valibot";
   import { createForm, reset, type SubmitHandler } from "@formisch/svelte";
-  import * as Card from "$lib/components/ui/card/index.js";
-  import * as Form from "$lib/components/ui/form/index.js";
-  import * as Field from "$lib/components/ui/field/index.js";
-  import * as InputGroup from "$lib/components/ui/input-group/index.js";
-  import { Button } from "$lib/components/ui/button/index.js";
-  import { Input } from "$lib/components/ui/input/index.js";
+  import * as Card from "@fractaldesign/fractalsvelte-shadcn/card";
+  import * as Form from "@fractaldesign/fractalsvelte-shadcn/form";
+  import * as Field from "@fractaldesign/fractalsvelte-shadcn/field";
+  import * as InputGroup from "@fractaldesign/fractalsvelte-shadcn/input-group";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
+  import { Input } from "@fractaldesign/fractalsvelte-shadcn/input";
 
   const FormSchema = v.object({
     title: v.pipe(

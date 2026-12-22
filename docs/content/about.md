@@ -5,7 +5,7 @@ description: Powered by amazing open source projects.
 
 ## About
 
-**fractalsvelte-shadcn** is a zero-Tailwind Svelte 5 port of [shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) and [shadcn/ui](https://ui.shadcn.com), rebuilt on pure standard CSS, [Fractalstyler](https://github.com/fractalmandala/fractalstyler) layers, and unified `variant`, `size`, and `shape` props from `@fractaldesign/fractalsvelte-ui`.
+**[@fractaldesign/fractalsvelte-shadcn](https://www.npmjs.com/package/@fractaldesign/fractalsvelte-shadcn)** ([GitHub](https://github.com/fractalmandala/fractalsvelte-shadcn)) is a zero-Tailwind Svelte 5 port of [shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) and [shadcn/ui](https://ui.shadcn.com), rebuilt on pure standard CSS, [Fractalstyler](https://github.com/fractalmandala/fractalstyler) layers, and unified `variant`, `size`, and `shape` props from `@fractaldesign/fractalsvelte-ui`.
 
 Upstream `shadcn-svelte` was created and maintained by [Huntabyte](https://x.com/huntabyte), [CokaKoala](https://github.com/adriangonz97), and [Aidan Bleser](https://x.com/ieeeedan) with contributions from the community.
 

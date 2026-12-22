@@ -3,7 +3,7 @@ title: Button Group
 description: A container that groups related buttons together with consistent styling.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/button-group
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/button-group
 ---
 
 <script>
@@ -50,7 +50,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import * as ButtonGroup from "$lib/components/ui/button-group/index.js";
+  import * as ButtonGroup from "@fractaldesign/fractalsvelte-shadcn/button-group";
 </script>
 ```
 

@@ -3,7 +3,7 @@ title: Sonner
 description: An opinionated toast component for Svelte.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/sonner
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/sonner
   doc: https://svelte-sonner.vercel.app/
 ---
 
@@ -50,7 +50,7 @@ If you wish to opt out of Dark Mode support, you can uninstall `mode-watcher` an
 
 ```svelte showLineNumbers title="+layout.svelte" {2,6}
 <script lang="ts">
-  import { Toaster } from "$lib/components/ui/sonner/index.js";
+  import { Toaster } from "@fractaldesign/fractalsvelte-shadcn/sonner";
   let { children } = $props();
 </script>
 
@@ -85,7 +85,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers title="+layout.svelte" {2,6}
 <script lang="ts">
-  import { Toaster } from "$lib/components/ui/sonner/index.js";
+  import { Toaster } from "@fractaldesign/fractalsvelte-shadcn/sonner";
   let { children } = $props();
 </script>
 
@@ -103,7 +103,7 @@ Copy and paste the following code into your project.
 ```svelte
 <script lang="ts">
   import { toast } from "svelte-sonner";
-  import { Button } from "$lib/components/ui/button/index.js";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 </script>
 ```
 

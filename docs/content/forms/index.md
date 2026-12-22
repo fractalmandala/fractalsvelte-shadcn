@@ -98,7 +98,7 @@ Create a `form` directory in `src/lib/components/ui` and add the files below. Ea
   generics="T extends Record<string, unknown>, U extends FormPath<T>"
 >
   import { Field as FormsnapField, type FieldProps } from "formsnap";
-  import { Field } from "$lib/components/ui/field/index.js";
+  import { Field } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChildren } from "$lib/utils.js";
   import type { ComponentProps } from "svelte";
   import type { FormPath } from "sveltekit-superforms";
@@ -136,7 +136,7 @@ Create a `form` directory in `src/lib/components/ui` and add the files below. Ea
 ```svelte title="src/lib/components/ui/form/form-label.svelte" showLineNumbers
 <script lang="ts">
   import { Label as FormsnapLabel, type LabelProps } from "formsnap";
-  import { FieldLabel } from "$lib/components/ui/field/index.js";
+  import { FieldLabel } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChild } from "$lib/utils.js";
 
   let {
@@ -163,7 +163,7 @@ Create a `form` directory in `src/lib/components/ui` and add the files below. Ea
     Description as FormsnapDescription,
     type DescriptionProps,
   } from "formsnap";
-  import { FieldDescription } from "$lib/components/ui/field/index.js";
+  import { FieldDescription } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChild } from "$lib/utils.js";
 
   let {
@@ -192,7 +192,7 @@ Create a `form` directory in `src/lib/components/ui` and add the files below. Ea
     FieldErrors as FormsnapFieldErrors,
     type FieldErrorsProps,
   } from "formsnap";
-  import { FieldError } from "$lib/components/ui/field/index.js";
+  import { FieldError } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChildrenOrChild } from "$lib/utils.js";
 
   let {
@@ -223,7 +223,7 @@ Create a `form` directory in `src/lib/components/ui` and add the files below. Ea
   generics="T extends Record<string, unknown>, U extends FormPath<T>"
 >
   import { Fieldset as FormsnapFieldset, type FieldsetProps } from "formsnap";
-  import { FieldSet } from "$lib/components/ui/field/index.js";
+  import { FieldSet } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChild } from "$lib/utils.js";
   import type { FormPath } from "sveltekit-superforms";
 
@@ -250,7 +250,7 @@ Create a `form` directory in `src/lib/components/ui` and add the files below. Ea
 ```svelte title="src/lib/components/ui/form/form-legend.svelte" showLineNumbers
 <script lang="ts">
   import { Legend as FormsnapLegend, type LegendProps } from "formsnap";
-  import { FieldLegend } from "$lib/components/ui/field/index.js";
+  import { FieldLegend } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChild } from "$lib/utils.js";
   import type { ComponentProps } from "svelte";
 
@@ -286,7 +286,7 @@ Create a `form` directory in `src/lib/components/ui` and add the files below. Ea
     ElementField as FormsnapElementField,
     type ElementFieldProps,
   } from "formsnap";
-  import { Field } from "$lib/components/ui/field/index.js";
+  import { Field } from "@fractaldesign/fractalsvelte-shadcn/field";
   import type { WithoutChildren } from "$lib/utils.js";
   import type { ComponentProps } from "svelte";
   import type { FormPathLeaves } from "sveltekit-superforms";
@@ -424,12 +424,12 @@ We can now build the form using the `Form` components.
 
 ```svelte title="src/routes/bug-report/bug-report-form.svelte" showLineNumbers
 <script lang="ts">
-  import * as Card from "$lib/components/ui/card/index.js";
-  import * as Form from "$lib/components/ui/form/index.js";
-  import * as Field from "$lib/components/ui/field/index.js";
-  import * as InputGroup from "$lib/components/ui/input-group/index.js";
-  import { Button } from "$lib/components/ui/button/index.js";
-  import { Input } from "$lib/components/ui/input/index.js";
+  import * as Card from "@fractaldesign/fractalsvelte-shadcn/card";
+  import * as Form from "@fractaldesign/fractalsvelte-shadcn/form";
+  import * as Field from "@fractaldesign/fractalsvelte-shadcn/field";
+  import * as InputGroup from "@fractaldesign/fractalsvelte-shadcn/input-group";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
+  import { Input } from "@fractaldesign/fractalsvelte-shadcn/input";
   import {
     type SuperValidated,
     type Infer,

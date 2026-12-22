@@ -3,7 +3,7 @@ title: Button
 description: Displays a button or a component that looks like a button.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/button
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/button
   api: https://bits-ui.com/docs/components/button#api-reference
 ---
 
@@ -51,7 +51,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import { Button } from "$lib/components/ui/button/index.js";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 </script>
 
 <Button variant="outline">Button</Button>

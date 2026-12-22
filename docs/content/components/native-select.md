@@ -3,7 +3,7 @@ title: Native Select
 description: A styled native HTML select element with consistent design system integration.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/native-select
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/native-select
 ---
 
 <script>
@@ -53,7 +53,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as NativeSelect from "$lib/components/ui/native-select/index.js";
+  import * as NativeSelect from "@fractaldesign/fractalsvelte-shadcn/native-select";
 </script>
 ```
 

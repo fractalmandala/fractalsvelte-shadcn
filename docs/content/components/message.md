@@ -3,7 +3,7 @@ title: Message
 description: Displays a message in a conversation, with optional avatar, header, footer, and alignment.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/message
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/message
 ---
 
 <script>
@@ -53,9 +53,9 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Avatar from "$lib/components/ui/avatar/index.js";
-  import * as Bubble from "$lib/components/ui/bubble/index.js";
-  import * as Message from "$lib/components/ui/message/index.js";
+  import * as Avatar from "@fractaldesign/fractalsvelte-shadcn/avatar";
+  import * as Bubble from "@fractaldesign/fractalsvelte-shadcn/bubble";
+  import * as Message from "@fractaldesign/fractalsvelte-shadcn/message";
 </script>
 ```
 

@@ -5,9 +5,9 @@ user-invocable: false
 allowed-tools: Bash(npx shadcn-svelte@latest *), Bash(pnpm dlx shadcn-svelte@latest *), Bash(bunx --bun shadcn-svelte@latest *)
 ---
 
-# fractalsvelte-shadcn (shadcn-svelte skill)
+# @fractaldesign/fractalsvelte-shadcn (skill)
 
-A zero-Tailwind framework for building UI, components, and design systems for Svelte 5 using pure standard CSS, Fractalstyler layers, and unified `variant`, `size`, and `shape` props (`$lib/tokens.js`, `$lib/variants.js`, `$lib/utils.js`). Components are added as source to the user's project.
+A zero-Tailwind Svelte 5 UI component library ([npm](https://www.npmjs.com/package/@fractaldesign/fractalsvelte-shadcn), [GitHub](https://github.com/fractalmandala/fractalsvelte-shadcn)) built on pure standard CSS, Fractalstyler layers, and unified `variant`, `size`, and `shape` props.
 
 > **IMPORTANT:** Run all CLI commands using the project's package runner: `npx shadcn-svelte@latest`, `pnpm dlx shadcn-svelte@latest`, or `bunx --bun shadcn-svelte@latest` — based on the project's package manager. Examples below use `npx shadcn-svelte@latest` but substitute the correct runner for the project.
 
@@ -17,15 +17,16 @@ Read `components.json` at the project root and, when you need the live file layo
 
 ## Imports (Svelte)
 
-Each component lives in its own folder with an `index.ts` barrel. Match the [installation docs](https://shadcn-svelte.com/docs/installation):
+Import styles once in your root layout (`import "@fractaldesign/fractalsvelte-shadcn/styles"`), and import components from `@fractaldesign/fractalsvelte-shadcn/<component>`:
 
-- **Multi-part components** (dialog, select, card, field, tabs, …): `import * as Dialog from "$lib/components/ui/dialog"` then `Dialog.Content`, `Dialog.Title`, `Card.Root`, `Card.Header`, etc. — whatever the barrel exports (short names and/or `Root as …` aliases).
-- **Single-component barrels** (only one meaningful component in the folder): **named imports** — `import { Button } from "$lib/components/ui/button"` and `<Button>`, not `import * as Button` + `Button.Root`. Same pattern for `{ Input }`, `{ Badge }`, `{ Spinner }`, `{ Checkbox }`, `{ Separator }`, `{ Skeleton }`, etc.
+- **Multi-part components** (dialog, select, card, field, tabs, …): `import * as Dialog from "@fractaldesign/fractalsvelte-shadcn/dialog"` then `Dialog.Content`, `Dialog.Title`, `Card.Root`, `Card.Header`, etc.
+- **Single-component barrels** (only one meaningful component in the folder): **named imports** — `import { Button } from "@fractaldesign/fractalsvelte-shadcn/button"` and `<Button>`, `{ Input }`, `{ Badge }`, `{ Spinner }`, `{ Checkbox }`, `{ Separator }`, `{ Skeleton }`, etc.
 
 ```ts
-import * as Dialog from "$lib/components/ui/dialog";
-import { Button } from "$lib/components/ui/button";
-import { Separator } from "$lib/components/ui/separator";
+import "@fractaldesign/fractalsvelte-shadcn/styles";
+import * as Dialog from "@fractaldesign/fractalsvelte-shadcn/dialog";
+import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
+import { Separator } from "@fractaldesign/fractalsvelte-shadcn/separator";
 ```
 
 Use the real aliases from `components.json` (often `$lib/components/ui/...`), not hardcoded paths.

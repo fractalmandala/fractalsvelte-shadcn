@@ -3,7 +3,7 @@ title: Checkbox
 description: A control that allows the user to toggle between checked and not checked.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/checkbox
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/checkbox
   doc: https://bits-ui.com/docs/components/checkbox
   api: https://bits-ui.com/docs/components/checkbox#api-reference
 ---
@@ -60,7 +60,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import { Checkbox } from "$lib/components/ui/checkbox/index.js";
+  import { Checkbox } from "@fractaldesign/fractalsvelte-shadcn/checkbox";
 </script>
 ```
 
@@ -74,7 +74,7 @@ Use `bind:checked` to control the checkbox state, or `onCheckedChange` to listen
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import { Checkbox } from "$lib/components/ui/checkbox/index.js";
+  import { Checkbox } from "@fractaldesign/fractalsvelte-shadcn/checkbox";
 
   let checked = $state(false);
 </script>

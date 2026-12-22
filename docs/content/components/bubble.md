@@ -3,7 +3,7 @@ title: Bubble
 description: Displays conversational content in a message bubble. Supports variants, alignment, grouping, reactions, and collapsible content.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/bubble
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/bubble
 ---
 
 <script>
@@ -53,7 +53,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Bubble from "$lib/components/ui/bubble/index.js";
+  import * as Bubble from "@fractaldesign/fractalsvelte-shadcn/bubble";
 </script>
 ```
 
@@ -166,7 +166,7 @@ You can turn a bubble into a link or button by using the `child` snippet on `Bub
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Bubble from "$lib/components/ui/bubble/index.js";
+  import * as Bubble from "@fractaldesign/fractalsvelte-shadcn/bubble";
 </script>
 
 <Bubble.Root variant="muted">

@@ -3,7 +3,7 @@ title: Avatar
 description: An image element with a fallback for representing the user.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/avatar
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/avatar
   doc: https://bits-ui.com/docs/components/avatar
   api: https://bits-ui.com/docs/components/avatar#api-reference
 ---
@@ -60,7 +60,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Avatar from "$lib/components/ui/avatar/index.js";
+  import * as Avatar from "@fractaldesign/fractalsvelte-shadcn/avatar";
 </script>
 ```
 

@@ -3,7 +3,7 @@ title: Carousel
 description: A carousel with motion and swipe built using Embla.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/carousel
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/carousel
   doc: https://www.embla-carousel.com/docs/v8/get-started/svelte
   api: https://www.embla-carousel.com/docs/v8/api
 ---
@@ -64,7 +64,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Carousel from "$lib/components/ui/carousel/index.js";
+  import * as Carousel from "@fractaldesign/fractalsvelte-shadcn/carousel";
 </script>
 ```
 
@@ -193,8 +193,8 @@ Use reactive state and the `setApi` prop to get an instance of the carousel API.
 
 ```svelte showLineNumbers {2,5,19}
 <script lang="ts">
-  import { type CarouselAPI } from "$lib/components/ui/carousel/context.js";
-  import * as Carousel from "$lib/components/ui/carousel/index.js";
+  import { type CarouselAPI } from "@fractaldesign/fractalsvelte-shadcn/carousel";
+  import * as Carousel from "@fractaldesign/fractalsvelte-shadcn/carousel";
 
   let api = $state<CarouselAPI>();
   let current = $state(0);
@@ -225,8 +225,8 @@ You can listen to events using the api instance from `setApi`.
 
 ```svelte showLineNumbers {2,5,7-13,16}
 <script lang="ts">
-  import { type CarouselAPI } from "$lib/components/ui/carousel/context.js";
-  import * as Carousel from "$lib/components/ui/carousel/index.js";
+  import { type CarouselAPI } from "@fractaldesign/fractalsvelte-shadcn/carousel";
+  import * as Carousel from "@fractaldesign/fractalsvelte-shadcn/carousel";
 
   let api = $state<CarouselAPI>();
 
@@ -257,7 +257,7 @@ You can use the `plugins` prop to add plugins to the carousel.
 ```svelte showLineNumbers {2,7-11}
 <script lang="ts">
   import Autoplay from "embla-carousel-autoplay";
-  import * as Carousel from "$lib/components/ui/carousel/index.js";
+  import * as Carousel from "@fractaldesign/fractalsvelte-shadcn/carousel";
 </script>
 
 <Carousel.Root

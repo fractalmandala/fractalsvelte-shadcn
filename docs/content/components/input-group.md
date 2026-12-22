@@ -3,7 +3,7 @@ title: Input Group
 description: Add addons, buttons, and helper content to inputs.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/input-group
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/input-group
 ---
 
 <script>
@@ -59,7 +59,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as InputGroup from "$lib/components/ui/input-group/index.js";
+  import * as InputGroup from "@fractaldesign/fractalsvelte-shadcn/input-group";
   import SearchIcon from "@lucide/svelte/icons/search";
 </script>
 ```

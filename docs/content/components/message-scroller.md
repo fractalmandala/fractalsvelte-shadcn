@@ -3,7 +3,7 @@ title: Message Scroller
 description: A chat scroll container that anchors turns, opens saved transcripts, follows streamed responses, loads history without jumping, and jumps to any message.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/message-scroller
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/message-scroller
 ---
 
 <script>
@@ -108,8 +108,8 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Message from "$lib/components/ui/message/index.js";
-  import * as MessageScroller from "$lib/components/ui/message-scroller/index.js";
+  import * as Message from "@fractaldesign/fractalsvelte-shadcn/message";
+  import * as MessageScroller from "@fractaldesign/fractalsvelte-shadcn/message-scroller";
 </script>
 ```
 
@@ -417,7 +417,7 @@ in any component inside the provider, including controls rendered outside the
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import { useMessageScroller } from "$lib/components/ui/message-scroller/index.js";
+  import { useMessageScroller } from "@fractaldesign/fractalsvelte-shadcn/message-scroller";
 
   const { scrollToMessage, scrollToEnd, scrollToStart } = useMessageScroller();
 </script>
@@ -446,7 +446,7 @@ highlights the current anchored turn.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import { useMessageScrollerVisibility } from "$lib/components/ui/message-scroller/index.js";
+  import { useMessageScrollerVisibility } from "@fractaldesign/fractalsvelte-shadcn/message-scroller";
 
   const visibility = useMessageScrollerVisibility();
 </script>
@@ -476,7 +476,7 @@ scroller itself, prefer the `data-scrollable` attribute.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import { useMessageScrollerScrollable } from "$lib/components/ui/message-scroller/index.js";
+  import { useMessageScrollerScrollable } from "@fractaldesign/fractalsvelte-shadcn/message-scroller";
 
   const scrollable = useMessageScrollerScrollable();
 </script>
@@ -524,8 +524,8 @@ rows.
 ```svelte showLineNumbers
 <script lang="ts">
   import { useVirtualizer } from "@shadcn-svelte/primitives/svelte-virtual";
-  import * as Message from "$lib/components/ui/message/index.js";
-  import * as MessageScroller from "$lib/components/ui/message-scroller/index.js";
+  import * as Message from "@fractaldesign/fractalsvelte-shadcn/message";
+  import * as MessageScroller from "@fractaldesign/fractalsvelte-shadcn/message-scroller";
 
   let {
     messages,

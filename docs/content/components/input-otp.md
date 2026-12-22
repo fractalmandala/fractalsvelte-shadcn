@@ -3,7 +3,7 @@ title: Input OTP
 description: Accessible one-time password component with copy-paste functionality.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/input-otp
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/input-otp
   doc: https://bits-ui.com/docs/components/pin-input
   api: https://bits-ui.com/docs/components/pin-input#api-reference
 ---
@@ -64,7 +64,7 @@ Copy and paste the following code into your project.
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as InputOTP from "$lib/components/ui/input-otp/index.js";
+  import * as InputOTP from "@fractaldesign/fractalsvelte-shadcn/input-otp";
 </script>
 ```
 
@@ -92,7 +92,7 @@ Use the `pattern` prop to define a custom pattern for the OTP input.
 
 ```svelte showLineNumbers {3,6}
 <script lang="ts">
-  import * as InputOTP from "$lib/components/ui/input-otp/index.js";
+  import * as InputOTP from "@fractaldesign/fractalsvelte-shadcn/input-otp";
   import { REGEXP_ONLY_DIGITS_AND_CHARS } from "bits-ui";
 </script>
 

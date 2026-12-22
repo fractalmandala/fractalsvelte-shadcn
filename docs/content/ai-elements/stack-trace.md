@@ -28,7 +28,7 @@ Stack Trace is built with the [Trace](/docs/components/trace) and [Code Block](/
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Trace from "$lib/components/ui/trace/index.js";
+  import * as Trace from "@fractaldesign/fractalsvelte-shadcn/trace";
 
   const [error, ...frames] = stack.split("\n").map((line) => line.trim());
 </script>

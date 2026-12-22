@@ -3,7 +3,7 @@ title: Trace
 description: The building block for reasoning, tool calls, sources and more.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/main/docs/src/lib/registry/ui/trace
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/trace
 ---
 
 <script>
@@ -83,7 +83,7 @@ Use a `Trace.Line` for a single step:
 
 ```svelte showLineNumbers
 <script lang="ts">
-  import * as Trace from "$lib/components/ui/trace/index.js";
+  import * as Trace from "@fractaldesign/fractalsvelte-shadcn/trace";
 </script>
 ```
 

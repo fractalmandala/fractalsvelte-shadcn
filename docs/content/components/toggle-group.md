@@ -3,7 +3,7 @@ title: Toggle Group
 description: A set of two-state buttons that can be toggled on or off.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/toggle-group
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/toggle-group
   doc: https://bits-ui.com/docs/components/toggle-group
   api: https://bits-ui.com/docs/components/toggle-group#api-reference
 ---
@@ -60,7 +60,7 @@ Copy and paste the following code into your project.
 
 ```svelte
 <script lang="ts">
-  import * as ToggleGroup from "$lib/components/ui/toggle-group/index.js";
+  import * as ToggleGroup from "@fractaldesign/fractalsvelte-shadcn/toggle-group";
 </script>
 ```
 

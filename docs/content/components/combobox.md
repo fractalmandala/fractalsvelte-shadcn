@@ -29,9 +29,9 @@ See installation instructions for the [Popover](/docs/components/popover#install
 <script lang="ts">
   import ChevronDownIcon from "@lucide/svelte/icons/chevron-down";
   import { tick } from "svelte";
-  import * as Command from "$lib/components/ui/command/index.js";
-  import * as Popover from "$lib/components/ui/popover/index.js";
-  import { Button } from "$lib/components/ui/button/index.js";
+  import * as Command from "@fractaldesign/fractalsvelte-shadcn/command";
+  import * as Popover from "@fractaldesign/fractalsvelte-shadcn/popover";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 
   const frameworks = ["Next.js", "SvelteKit", "Nuxt.js", "Remix", "Astro"];
 

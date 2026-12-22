@@ -220,7 +220,7 @@ Next, we'll create a `<DataTable />` component to render our table.
     createTable,
     FlexRender,
   } from "@tanstack/svelte-table";
-  import * as Table from "$lib/components/ui/table/index.js";
+  import * as Table from "@fractaldesign/fractalsvelte-shadcn/table";
   import { features, type DataTableFeatures } from "./data-table-features.js";
 
   type DataTableProps<TData extends RowData> = {
@@ -389,8 +389,8 @@ We'll start by defining the actions menu in our `data-table-actions.svelte` comp
 ```svelte showLineNumbers title="routes/payments/data-table-actions.svelte"
 <script lang="ts">
   import EllipsisIcon from "@lucide/svelte/icons/ellipsis";
-  import { Button } from "$lib/components/ui/button/index.js";
-  import * as DropdownMenu from "$lib/components/ui/dropdown-menu/index.js";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
+  import * as DropdownMenu from "@fractaldesign/fractalsvelte-shadcn/dropdown-menu";
 
   let { id }: { id: string } = $props();
 </script>
@@ -463,7 +463,7 @@ We can add pagination controls to our table using the `<Button />` component and
 
 ```svelte showLineNumbers title="routes/payments/data-table.svelte"
 <script lang="ts" generics="TData extends RowData">
-  import { Button } from "$lib/components/ui/button/index.js";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 
   // ...the rest of the script stays the same
 </script>
@@ -534,7 +534,7 @@ We'll start by creating a component to render a sortable email header button.
 <script lang="ts">
   import type { ComponentProps } from "svelte";
   import ArrowUpDownIcon from "@lucide/svelte/icons/arrow-up-down";
-  import { Button } from "$lib/components/ui/button/index.js";
+  import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 
   let { variant = "ghost", ...restProps }: ComponentProps<typeof Button> =
     $props();
@@ -592,7 +592,7 @@ The `columnFilteringFeature`, filtered row model, and the `includesString` filte
 
 ```svelte showLineNumbers title="routes/payments/data-table.svelte"
 <script lang="ts" generics="TData extends RowData">
-  import { Input } from "$lib/components/ui/input/index.js";
+  import { Input } from "@fractaldesign/fractalsvelte-shadcn/input";
 
   // ...the rest of the script stays the same
 </script>
@@ -631,7 +631,7 @@ Adding column visibility is fairly simple using the `@tanstack/svelte-table` vis
 
 ```svelte showLineNumbers title="routes/payments/data-table.svelte"
 <script lang="ts" generics="TData extends RowData">
-  import * as DropdownMenu from "$lib/components/ui/dropdown-menu/index.js";
+  import * as DropdownMenu from "@fractaldesign/fractalsvelte-shadcn/dropdown-menu";
 
   // ...the rest of the script stays the same
 </script>
@@ -692,7 +692,7 @@ We'll start by defining the checkbox component in our `data-table-checkbox.svelt
 ```svelte showLineNumbers title="routes/payments/data-table-checkbox.svelte"
 <script lang="ts">
   import type { ComponentProps } from "svelte";
-  import { Checkbox } from "$lib/components/ui/checkbox/index.js";
+  import { Checkbox } from "@fractaldesign/fractalsvelte-shadcn/checkbox";
 
   let {
     checked = false,

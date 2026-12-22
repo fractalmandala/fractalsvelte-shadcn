@@ -3,7 +3,7 @@ title: Chart
 description: Beautiful charts. Built using LayerChart. Copy and paste into your apps.
 component: true
 links:
-  source: https://github.com/huntabyte/shadcn-svelte/tree/next/sites/docs/src/lib/registry/ui/chart
+  source: https://github.com/fractalmandala/fractalsvelte-shadcn/tree/main/docs/src/lib/registry/ui/chart
 ---
 
 <script>
@@ -41,7 +41,7 @@ We designed the `Chart` component with composition in mind. **You build your cha
 
 ```svelte showLineNumbers /Chart.Container/ /Chart.Tooltip/
 <script lang="ts">
-  import * as Chart from "$lib/components/ui/chart/index.js";
+  import * as Chart from "@fractaldesign/fractalsvelte-shadcn/chart";
   import { BarChart } from "layerchart";
 
   const data = [
@@ -156,7 +156,7 @@ The chart config holds configuration for the chart. This is where you place huma
 
 ```svelte title="lib/components/example-chart.svelte" showLineNumbers
 <script lang="ts">
-  import * as Chart from "$lib/components/ui/chart/index.js";
+  import * as Chart from "@fractaldesign/fractalsvelte-shadcn/chart";
 
   const chartConfig = {
     desktop: {
@@ -358,7 +358,7 @@ This allows you to share config and color tokens between charts. It can also wor
 ```svelte
 <script lang="ts">
   import MonitorIcon from "@lucide/svelte/icons/monitor";
-  import * as Chart from "$lib/components/ui/chart/index.js";
+  import * as Chart from "@fractaldesign/fractalsvelte-shadcn/chart";
 
   const chartConfig = {
     desktop: {
