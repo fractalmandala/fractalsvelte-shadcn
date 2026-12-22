@@ -1,4 +1,4 @@
-import { type RegistryItem } from "@fractaldesign/fractalsvelte-shadcn/schema";
+import { type RegistryItem } from "@fractaldesign/fractalsvelte-shadcn-cli/schema";
 
 export const BASE_THEMES = [
 	{

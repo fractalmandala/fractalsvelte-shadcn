@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { isPresetCode } from "@fractaldesign/fractalsvelte-shadcn/preset";
+	import { isPresetCode } from "@fractaldesign/fractalsvelte-shadcn-cli/preset";
 	import * as Dialog from "$lib/registry/ui/dialog/index.js";
 	import * as Field from "$lib/registry/ui/field/index.js";
 	import { useDesignSystem } from "$lib/features/design-system/index.js";

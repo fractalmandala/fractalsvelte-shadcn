@@ -3,7 +3,7 @@ import os from "node:os";
 import path from "node:path";
 import { styleText } from "node:util";
 import { twMerge } from "cn";
-import { PRESET_STYLES } from "@fractaldesign/fractalsvelte-shadcn/preset";
+import { PRESET_STYLES } from "@fractaldesign/fractalsvelte-shadcn-cli/preset";
 import {
 	findCommentRanges,
 	parseParityIgnore,

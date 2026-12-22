@@ -6,7 +6,7 @@
 	import * as Sidebar from "$lib/registry/ui/sidebar/index.js";
 	import { cn } from "$lib/utils.js";
 	import { groupItemsByType } from "../lib/utils.js";
-	import type { RegistryItem } from "@fractaldesign/fractalsvelte-shadcn/schema";
+	import type { RegistryItem } from "@fractaldesign/fractalsvelte-shadcn-cli/schema";
 
 	type Props = {
 		items: Pick<RegistryItem, "name" | "title" | "type">[];

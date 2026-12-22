@@ -1,5 +1,5 @@
 import { error, json } from "@sveltejs/kit";
-import { decodePreset } from "@fractaldesign/fractalsvelte-shadcn/preset";
+import { decodePreset } from "@fractaldesign/fractalsvelte-shadcn-cli/preset";
 import { buildRegistryBase } from "$lib/registry/config.js";
 
 export async function GET({ request }) {

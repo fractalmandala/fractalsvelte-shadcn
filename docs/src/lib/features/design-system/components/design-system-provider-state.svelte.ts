@@ -9,7 +9,7 @@ import {
 	type PresetConfig,
 	PRESET_BASE_COLOR_KEYS,
 	PRESET_CHART_COLORS,
-} from "@fractaldesign/fractalsvelte-shadcn/preset";
+} from "@fractaldesign/fractalsvelte-shadcn-cli/preset";
 import { SvelteURLSearchParams } from "svelte/reactivity";
 import {
 	BASE_THEMES,

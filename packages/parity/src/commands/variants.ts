@@ -1,5 +1,5 @@
 import { Command } from "commander";
-import { PRESET_STYLES } from "@fractaldesign/fractalsvelte-shadcn/preset";
+import { PRESET_STYLES } from "@fractaldesign/fractalsvelte-shadcn-cli/preset";
 import { runParity } from "../compare.ts";
 import { handleError } from "../utils/errors.ts";
 import { applySharedOptions, toRunOptions } from "../utils/options.ts";

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import ComponentPreviewTabs from "./component-preview-tabs.svelte";
-	import type { PresetConfig } from "@fractaldesign/fractalsvelte-shadcn/preset";
+	import type { PresetConfig } from "@fractaldesign/fractalsvelte-shadcn-cli/preset";
 	import type { Component } from "svelte";
 	import type { HTMLAttributes } from "svelte/elements";
 

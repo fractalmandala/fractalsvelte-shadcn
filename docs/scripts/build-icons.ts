@@ -2,7 +2,7 @@
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
 import { watch } from "node:fs";
-import { iconLibraries, type IconLibraryName } from "@fractaldesign/fractalsvelte-shadcn/icons";
+import { iconLibraries, type IconLibraryName } from "@fractaldesign/fractalsvelte-shadcn-cli/icons";
 
 const SEARCH_BASE = "src/";
 const REGISTRY_BASE = "src/lib/registry";

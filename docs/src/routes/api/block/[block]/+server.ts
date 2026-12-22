@@ -1,6 +1,6 @@
 import path from "node:path";
 import { json } from "@sveltejs/kit";
-import { registryItemSchema } from "@fractaldesign/fractalsvelte-shadcn/schema";
+import { registryItemSchema } from "@fractaldesign/fractalsvelte-shadcn-cli/schema";
 import { z } from "zod";
 import { highlightCode } from "$lib/highlight-code.js";
 import {

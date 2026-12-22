@@ -1,5 +1,5 @@
 {
-	"name": "@fractaldesign/fractalsvelte-shadcn",
+	"name": "@fractaldesign/fractalsvelte-shadcn-cli",
 	"version": "0.0.1",
 	"description": "Zero-Tailwind Svelte 5 component library CLI & utilities (pure CSS + Fractalstyler).",
 	"license": "MIT",

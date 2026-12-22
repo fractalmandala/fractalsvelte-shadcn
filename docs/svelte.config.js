@@ -2,7 +2,7 @@
 import adapter from "@sveltejs/adapter-cloudflare";
 import MagicString from "magic-string";
 import { mdsx } from "mdsx";
-import { PRESET_STYLES } from "@fractaldesign/fractalsvelte-shadcn/preset";
+import { PRESET_STYLES } from "@fractaldesign/fractalsvelte-shadcn-cli/preset";
 import { mdsxConfig } from "./mdsx.config.js";
 
 /** @type {import('@sveltejs/kit').Config} */

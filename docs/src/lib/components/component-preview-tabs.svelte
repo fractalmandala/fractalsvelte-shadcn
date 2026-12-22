@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Button } from "$lib/registry/ui/button/index.js";
 	import { cn } from "$lib/utils.js";
-	import type { PresetConfig } from "@fractaldesign/fractalsvelte-shadcn/preset";
+	import type { PresetConfig } from "@fractaldesign/fractalsvelte-shadcn-cli/preset";
 	import type { Component, Snippet } from "svelte";
 	import type { HTMLAttributes } from "svelte/elements";
 

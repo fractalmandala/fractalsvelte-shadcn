@@ -132,7 +132,7 @@
 		"rimraf": "^6.1.3",
 		"rollup-plugin-visualizer": "^6.0.5",
 		"runed": "^0.37.1",
-		"@fractaldesign/fractalsvelte-shadcn": "workspace:^",
+		"@fractaldesign/fractalsvelte-shadcn-cli": "workspace:^",
 		"shiki": "^3.20.0",
 		"svelte": "catalog:",
 		"svelte-check": "catalog:",

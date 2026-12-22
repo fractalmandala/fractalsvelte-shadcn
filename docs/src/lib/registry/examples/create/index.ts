@@ -1,4 +1,4 @@
-import type { RegistryItemType } from "@fractaldesign/fractalsvelte-shadcn/schema";
+import type { RegistryItemType } from "@fractaldesign/fractalsvelte-shadcn-cli/schema";
 
 type Example = {
 	title: string;
