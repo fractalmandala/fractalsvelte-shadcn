@@ -1,70 +1,23 @@
 ---
 title: Skills
-description: Give your AI assistant deep knowledge of shadcn-svelte components, patterns, and best practices.
+description: Give your AI assistant deep knowledge of @fractaldesign/fractalsvelte-shadcn components, unified props, Fractalstyler, and MCP tools.
 ---
 
 <script>
-	import PMExecute from "$lib/components/pm-execute.svelte";
 	import Steps from "$lib/components/steps.svelte";
-	import Step from "$lib/components/step.svelte";
-
-	let { viewerData, links } = $props();
 </script>
 
-Skills give AI assistants like Claude Code project-aware context about shadcn-svelte. When installed, your AI assistant knows how to find, install, compose, and customize components using the correct APIs and patterns for your project.
-
-For example, you can ask your AI assistant to:
-
-- _"Add a login form with email and password fields."_
-- _"Create a settings page with a form for updating profile information."_
-- _"Build a dashboard with a sidebar, stats cards, and a data table."_
-
-The skill reads your project's `components.json` and provides the assistant with your framework, aliases, installed components, icon library, and base library so it can generate correct code on the first try.
-
----
-
-## Install
-
-<PMExecute command="skills add huntabyte/shadcn-svelte" />
-
-This installs the shadcn-svelte skill into your project. Once installed, your AI assistant automatically loads it when working with shadcn-svelte components.
-
-Learn more about skills at [skills.sh](https://skills.sh).
-
----
+The **`fractalsvelte-shadcn` Agent Skill** (`skills/fractalsvelte-shadcn/SKILL.md`, also shipped inside the `@fractaldesign/fractalsvelte-shadcn` npm package) teaches AI assistants how to compose interfaces, style with Fractalstyler, extend unified `variant`/`size`/`shape` props, and scaffold new components — with zero Tailwind.
 
 ## What's Included
 
-The skill provides your AI assistant with the following knowledge:
+The skill uses a 2-path workflow modeled after Vercel's `ui-sdk` skill:
 
-### Project Context
+1. **Path 1 — Build Interfaces (`references/build-interface.md`)**: Component decision matrix ("don't hand-roll shipped ARIA roles"), Fractalstyler container/gap/alignment grammar, and canonical Svelte 5 composition recipes.
+2. **Path 2 — Create or Extend Components (`references/create-component.md`)**: Complete blueprint for Svelte 5 runes, `@fractaldesign/fractalsvelte-shadcn/{tokens,variants,utils}`, `data-slot`/`data-shape`/`data-fs-variant`/`data-fs-size`, and `<!-- @component -->` docblocks.
+3. **Props & Token Reference (`references/props-and-tokens.md`)**: Full tables for `FractalVariant`, `ControlShape`, `ContainerShape`, `ExtendedSize`, `Tone`, and the `bridge.css` token map.
+4. **MCP Setup (`references/mcp-setup.md`)**: Configuration for the 8-tool stdio MCP server (`fractalsvelte-shadcn-mcp`).
 
-On every interaction, the skill reads your `components.json` to get your project's configuration: framework (SvelteKit, Vite, Astro), CSS setup, aliases, installed components, icon library, and resolved file paths.
+## Pairing with the MCP Server
 
-### CLI Commands
-
-Full reference for the shadcn-svelte CLI commands: `init`, `add`, and `registry build`. Includes flags and smart merge workflows.
-
-### Theming and Customization
-
-How pure CSS variables, OKLCH colors, dark mode, custom colors, border radius, Fractalstyler layers, and unified `variant`/`size`/`shape` props work.
-
-### Registry Authoring
-
-How to build and publish custom component registries: `registry.json` format, item types, file objects, dependencies, CSS variables, building, and hosting.
-
----
-
-## How It Works
-
-1. **Project detection** — The skill activates when it finds a `components.json` file in your project.
-2. **Context injection** — It reads your project configuration and injects it into the assistant's context.
-3. **Pattern enforcement** — The assistant follows shadcn-svelte composition rules: using `Field.Group` for forms, namespace imports, Svelte 5 runes, and correct Bits UI APIs.
-4. **Component discovery** — The assistant checks installed components and local docs before generating code.
-
-## Learn More
-
-- [CLI](/docs/cli) — Full CLI command reference
-- [Theming](/docs/theming) — CSS variables and customization
-- [Registry](/docs/registry) — Building and publishing custom registries
-- [skills.sh](https://skills.sh) — Learn more about AI skills
+For live lookup and validation, pair the skill with the [MCP Server](/docs/mcp) so your agent can call `get_component`, `search_fractalstyler`, `get_layout_recipes`, `scaffold_component`, and `lint_snippet` directly.

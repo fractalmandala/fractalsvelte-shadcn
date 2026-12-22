@@ -18,7 +18,15 @@ export type NavItemWithChildren = NavItem & {
 	items: NavItemWithChildren[];
 };
 
-export const PAGES_NEW = ["/docs/components/trace", "/docs/components/code-block"];
+export const PAGES_NEW = [
+	"/docs/props",
+	"/docs/fractalstyler",
+	"/docs/composing-layouts",
+	"/docs/custom-components",
+	"/docs/mcp",
+	"/docs/components/trace",
+	"/docs/components/code-block",
+];
 
 export const PAGES_UPDATED: string[] = [];
 
@@ -60,6 +68,11 @@ function generateSectionsNav(): SidebarNavItem[] {
 			items: [],
 		},
 		{
+			title: "MCP Server",
+			href: "/docs/mcp",
+			items: [],
+		},
+		{
 			title: "Skills",
 			href: "/docs/skills",
 			items: [],
@@ -92,6 +105,26 @@ function generateGetStartedNav(): SidebarNavItem[] {
 			items: [],
 		},
 		{
+			title: "Unified Props",
+			href: "/docs/props",
+			items: [],
+		},
+		{
+			title: "Fractalstyler",
+			href: "/docs/fractalstyler",
+			items: [],
+		},
+		{
+			title: "Composing Layouts",
+			href: "/docs/composing-layouts",
+			items: [],
+		},
+		{
+			title: "Custom Components",
+			href: "/docs/custom-components",
+			items: [],
+		},
+		{
 			title: "Typeset",
 			href: "/docs/typeset",
 			items: [],
@@ -102,8 +135,8 @@ function generateGetStartedNav(): SidebarNavItem[] {
 			items: [],
 		},
 		{
-			title: "CLI",
-			href: "/docs/cli",
+			title: "MCP Server",
+			href: "/docs/mcp",
 			items: [],
 		},
 		{

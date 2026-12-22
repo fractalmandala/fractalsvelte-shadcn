@@ -1,6 +1,6 @@
 {
 	"name": "@fractaldesign/fractalsvelte-shadcn",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "Zero-Tailwind Svelte 5 component library built on Bits UI, pure standard CSS, Fractalstyler layers, and unified variant/size/shape props.",
 	"license": "MIT",
 	"author": "Fractalmandala",
@@ -31,9 +31,14 @@
 	],
 	"files": [
 		"dist",
+		"mcp",
+		"skills",
 		"README.md",
 		"LICENSE.md"
 	],
+	"bin": {
+		"fractalsvelte-shadcn-mcp": "./mcp/server.mjs"
+	},
 	"type": "module",
 	"sideEffects": [
 		"*.css"
@@ -383,7 +388,9 @@
 	},
 	"scripts": {
 		"sync:ui": "node scripts/sync-from-docs.mjs",
-		"build": "pnpm sync:ui && svelte-kit sync && svelte-package && publint",
+		"build:mcp": "node scripts/build-mcp-data.mjs",
+		"mcp": "node mcp/server.mjs",
+		"build": "pnpm sync:ui && pnpm build:mcp && svelte-kit sync && svelte-package && publint",
 		"check": "svelte-check --tsconfig ./tsconfig.json",
 		"clean": "rimraf dist .svelte-kit"
 	},

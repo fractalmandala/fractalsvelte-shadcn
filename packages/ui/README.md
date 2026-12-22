@@ -1,6 +1,6 @@
 # @fractaldesign/fractalsvelte-shadcn
 
-Zero-Tailwind Svelte 5 component library built on **Bits UI**, **pure standard CSS**, **Fractalstyler** layers, and unified `variant`, `size`, and `shape` props.
+Zero-Tailwind Svelte 5 component library (**62 component families**) built on **Bits UI**, **pure standard CSS**, bundled **Fractalstyler** layers, unified `variant`, `size`, `shape`, and `iconOnly` props, plus a built-in **Agent Skill + 8-tool stdio MCP server**.
 
 - **npm**: https://www.npmjs.com/package/@fractaldesign/fractalsvelte-shadcn
 - **GitHub**: https://github.com/fractalmandala/fractalsvelte-shadcn
@@ -13,7 +13,7 @@ pnpm add @fractaldesign/fractalsvelte-shadcn
 npm install @fractaldesign/fractalsvelte-shadcn
 ```
 
-Import the pure CSS stylesheet once in your app entry (e.g. `src/routes/+layout.svelte` or `src/main.ts`):
+Import the pure CSS stylesheet once in your app entry (e.g. `src/routes/+layout.svelte` or `src/main.ts`). You do **not** need to install `tailwindcss` or `@fractaldesign/fractalstyler` separately — the precompiled utility CSS, 7 core Fractalstyler layers, and token bridge are all bundled inside `@fractaldesign/fractalsvelte-shadcn/styles`:
 
 ```ts
 import "@fractaldesign/fractalsvelte-shadcn/styles";
@@ -28,7 +28,6 @@ Import any component from its subpath (`@fractaldesign/fractalsvelte-shadcn/<com
 	import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 	import { Badge } from "@fractaldesign/fractalsvelte-shadcn/badge";
 	import * as Card from "@fractaldesign/fractalsvelte-shadcn/card";
-	import * as Dialog from "@fractaldesign/fractalsvelte-shadcn/dialog";
 </script>
 
 <Card.Root shape="curved">
@@ -43,6 +42,21 @@ Import any component from its subpath (`@fractaldesign/fractalsvelte-shadcn/<com
 		<Button variant="themed" size="lg" shape="modern">Continue</Button>
 	</Card.Footer>
 </Card.Root>
+```
+
+## AI Agents (MCP Server & Skill)
+
+The package ships a zero-dependency **8-tool stdio MCP server** (`fractalsvelte-shadcn-mcp`) and an **Agent Skill** (`skills/fractalsvelte-shadcn/SKILL.md`) so AI agents can inspect all 62 components, search Fractalstyler classes, generate layout recipes, scaffold new Svelte 5 components, and lint generated snippets:
+
+```json
+{
+  "mcpServers": {
+    "fractalsvelte-shadcn": {
+      "command": "npx",
+      "args": ["-y", "-p", "@fractaldesign/fractalsvelte-shadcn", "fractalsvelte-shadcn-mcp"]
+    }
+  }
+}
 ```
 
 ## Subpath Exports

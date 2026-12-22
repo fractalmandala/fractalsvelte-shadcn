@@ -1,0 +1,1709 @@
+{
+  "package": "@fractaldesign/fractalsvelte-shadcn",
+  "version": "0.0.2",
+  "npm": "https://www.npmjs.com/package/@fractaldesign/fractalsvelte-shadcn",
+  "github": "https://github.com/fractalmandala/fractalsvelte-shadcn",
+  "cascadeOrder": "@layer properties, fractalstyler, theme, tokens, base, components, types, utilities;",
+  "axes": {
+    "variant": {
+      "shadcnNative": [
+        "default",
+        "secondary",
+        "outline",
+        "ghost",
+        "destructive",
+        "link"
+      ],
+      "fractalstyler": [
+        "primary",
+        "secondary",
+        "themed",
+        "soft",
+        "outline",
+        "ghost",
+        "link",
+        "info",
+        "success",
+        "warning",
+        "danger",
+        "neutral"
+      ],
+      "aliases": {
+        "primary": "default",
+        "danger": "destructive + data-fs-variant='danger'"
+      },
+      "attribute": "data-fs-variant"
+    },
+    "size": {
+      "shadcnNative": [
+        "default",
+        "xs",
+        "sm",
+        "lg",
+        "icon",
+        "icon-xs",
+        "icon-sm",
+        "icon-lg"
+      ],
+      "extendedShort": [
+        "md",
+        "bs",
+        "xl",
+        "2xl",
+        "3xl"
+      ],
+      "fractalHeightLadder": [
+        "h-xs",
+        "h-sm",
+        "h-md",
+        "h-bs",
+        "h-lg",
+        "h-xl",
+        "h-2xl",
+        "h-3xl"
+      ],
+      "modifiers": [
+        "iconOnly (boolean -> data-icon-only='true')"
+      ],
+      "attribute": "data-fs-size"
+    },
+    "shape": {
+      "ControlShape": [
+        "rect",
+        "mincurved",
+        "modern",
+        "curved",
+        "round"
+      ],
+      "ContainerShape": [
+        "rect",
+        "mincurved",
+        "modern",
+        "curved"
+      ],
+      "attribute": "data-shape",
+      "note": "Omitting shape preserves the shadcn preset radius; passing shape applies an unlayered border-radius override."
+    },
+    "tone": {
+      "values": [
+        "neutral",
+        "info",
+        "success",
+        "warning",
+        "danger"
+      ]
+    }
+  },
+  "bridgeVars": [
+    {
+      "name": "--lightningcss-light",
+      "value": "initial"
+    },
+    {
+      "name": "--lightningcss-dark",
+      "value": ""
+    },
+    {
+      "name": "--bg",
+      "value": "var(--background)"
+    },
+    {
+      "name": "--bg-surface",
+      "value": "var(--card)"
+    },
+    {
+      "name": "--bg-panel",
+      "value": "var(--popover)"
+    },
+    {
+      "name": "--bg-muted",
+      "value": "var(--muted)"
+    },
+    {
+      "name": "--text-primary",
+      "value": "var(--foreground)"
+    },
+    {
+      "name": "--text-secondary",
+      "value": "var(--muted-foreground)"
+    },
+    {
+      "name": "--text-muted",
+      "value": "var(--muted-foreground)"
+    },
+    {
+      "name": "--text-inverse",
+      "value": "var(--primary-foreground)"
+    },
+    {
+      "name": "--text-accent",
+      "value": "var(--primary)"
+    },
+    {
+      "name": "--white-fixed",
+      "value": "oklch(1 0 0)"
+    },
+    {
+      "name": "--bg-button",
+      "value": "var(--primary)"
+    },
+    {
+      "name": "--bg-button-hover",
+      "value": "color-mix(in oklab, var(--primary) 90%, transparent)"
+    },
+    {
+      "name": "--bg-button-active",
+      "value": "color-mix(in oklab, var(--primary) 82%, transparent)"
+    },
+    {
+      "name": "--on-button",
+      "value": "var(--primary-foreground)"
+    },
+    {
+      "name": "--bg-button-secondary",
+      "value": "var(--secondary)"
+    },
+    {
+      "name": "--bg-button-secondary-hover",
+      "value": "color-mix(in oklab, var(--secondary) 80%, transparent)"
+    },
+    {
+      "name": "--bg-button-secondary-active",
+      "value": "color-mix(in oklab, var(--secondary) 70%, transparent)"
+    },
+    {
+      "name": "--on-button-secondary",
+      "value": "var(--secondary-foreground)"
+    },
+    {
+      "name": "--theme-color",
+      "value": "var(--primary)"
+    },
+    {
+      "name": "--theme-color-down",
+      "value": "color-mix(in oklab, var(--primary) 86%, black)"
+    },
+    {
+      "name": "--theme-color-up",
+      "value": "color-mix(in oklab, var(--primary) 86%, white)"
+    },
+    {
+      "name": "--on-theme",
+      "value": "var(--primary-foreground)"
+    },
+    {
+      "name": "--border-subtle",
+      "value": "var(--border)"
+    },
+    {
+      "name": "--border-strong",
+      "value": "var(--input)"
+    },
+    {
+      "name": "--state-hover",
+      "value": "var(--accent)"
+    },
+    {
+      "name": "--state-selected",
+      "value": "var(--muted)"
+    },
+    {
+      "name": "--fs-info",
+      "value": "oklch(0.58 0.17 245)"
+    },
+    {
+      "name": "--fs-info-fg",
+      "value": "oklch(0.985 0 0)"
+    },
+    {
+      "name": "--fs-info-soft",
+      "value": "color-mix(in oklab, var(--fs-info) 14%, transparent)"
+    },
+    {
+      "name": "--fs-success",
+      "value": "oklch(0.56 0.16 150)"
+    },
+    {
+      "name": "--fs-success-fg",
+      "value": "oklch(0.985 0 0)"
+    },
+    {
+      "name": "--fs-success-soft",
+      "value": "color-mix(in oklab, var(--fs-success) 14%, transparent)"
+    },
+    {
+      "name": "--fs-warning",
+      "value": "oklch(0.72 0.16 75)"
+    },
+    {
+      "name": "--fs-warning-fg",
+      "value": "oklch(0.18 0.03 75)"
+    },
+    {
+      "name": "--fs-warning-soft",
+      "value": "color-mix(in oklab, var(--fs-warning) 18%, transparent)"
+    },
+    {
+      "name": "--fs-danger",
+      "value": "var(--destructive)"
+    },
+    {
+      "name": "--fs-danger-fg",
+      "value": "var(--destructive-foreground, oklch(0.985 0 0))"
+    },
+    {
+      "name": "--fs-danger-soft",
+      "value": "color-mix(in oklab, var(--destructive) 14%, transparent)"
+    },
+    {
+      "name": "--fs-neutral",
+      "value": "var(--muted)"
+    },
+    {
+      "name": "--fs-neutral-fg",
+      "value": "var(--foreground)"
+    },
+    {
+      "name": "--fs-info",
+      "value": "oklch(0.68 0.16 245)"
+    },
+    {
+      "name": "--fs-info-soft",
+      "value": "color-mix(in oklab, var(--fs-info) 20%, transparent)"
+    },
+    {
+      "name": "--fs-success",
+      "value": "oklch(0.66 0.16 150)"
+    },
+    {
+      "name": "--fs-success-soft",
+      "value": "color-mix(in oklab, var(--fs-success) 20%, transparent)"
+    },
+    {
+      "name": "--fs-warning",
+      "value": "oklch(0.78 0.15 78)"
+    },
+    {
+      "name": "--fs-warning-fg",
+      "value": "oklch(0.16 0.02 78)"
+    },
+    {
+      "name": "--fs-warning-soft",
+      "value": "color-mix(in oklab, var(--fs-warning) 22%, transparent)"
+    },
+    {
+      "name": "--fs-danger-soft",
+      "value": "color-mix(in oklab, var(--destructive) 22%, transparent)"
+    }
+  ],
+  "tokensSource": "/**\n * Shared visual prop axes ported from @fractaldesign/fractalsvelte-ui,\n * designed to stay 100% backward-compatible with shadcn-svelte component APIs.\n */\n\n/**\n * Semantic visual variants ported from `@fractaldesign/fractalsvelte-ui`.\n * @stable\n */\nexport const FRACTAL_VARIANTS = [\n\t\"primary\",\n\t\"secondary\",\n\t\"themed\",\n\t\"soft\",\n\t\"outline\",\n\t\"ghost\",\n\t\"link\",\n\t\"info\",\n\t\"success\",\n\t\"warning\",\n\t\"danger\",\n\t\"neutral\",\n] as const;\nexport type FractalVariant = (typeof FRACTAL_VARIANTS)[number];\n\n/**\n * Corner shapes for single-line interactive controls.\n * @stable\n */\nexport const CONTROL_SHAPES = [\"rect\", \"mincurved\", \"modern\", \"curved\", \"round\"] as const;\nexport type ControlShape = (typeof CONTROL_SHAPES)[number];\n\n/**\n * Corner shapes for multi-line containers (excludes `round` to avoid clipped content).\n * @stable\n */\nexport const CONTAINER_SHAPES = [\"rect\", \"mincurved\", \"modern\", \"curved\"] as const;\nexport type ContainerShape = (typeof CONTAINER_SHAPES)[number];\n\n/**\n * Fractalstyler height ladder tokens (`h-xs` through `h-3xl`).\n * @stable\n */\nexport const FRACTAL_SIZES = [\n\t\"h-xs\",\n\t\"h-sm\",\n\t\"h-md\",\n\t\"h-bs\",\n\t\"h-lg\",\n\t\"h-xl\",\n\t\"h-2xl\",\n\t\"h-3xl\",\n] as const;\nexport type FractalSize = (typeof FRACTAL_SIZES)[number];\n\n/**\n * Extended size tokens accepted alongside native shadcn sizes.\n * @stable\n */\nexport const EXTENDED_SIZES = [\n\t\"md\",\n\t\"bs\",\n\t\"xl\",\n\t\"2xl\",\n\t\"3xl\",\n\t...FRACTAL_SIZES,\n] as const;\nexport type ExtendedSize = (typeof EXTENDED_SIZES)[number];\n\n/**\n * Semantic status tones.\n * @stable\n */\nexport const TONES = [\"neutral\", \"info\", \"success\", \"warning\", \"danger\"] as const;\nexport type Tone = (typeof TONES)[number];\n\nconst EXTENDED_VARIANT_SET = new Set<string>([\n\t\"themed\",\n\t\"soft\",\n\t\"info\",\n\t\"success\",\n\t\"warning\",\n\t\"danger\",\n\t\"neutral\",\n]);\n\nconst EXTENDED_SIZE_MAP: Record<string, FractalSize> = {\n\tmd: \"h-md\",\n\tbs: \"h-bs\",\n\txl: \"h-xl\",\n\t\"2xl\": \"h-2xl\",\n\t\"3xl\": \"h-3xl\",\n\t\"h-xs\": \"h-xs\",\n\t\"h-sm\": \"h-sm\",\n\t\"h-md\": \"h-md\",\n\t\"h-bs\": \"h-bs\",\n\t\"h-lg\": \"h-lg\",\n\t\"h-xl\": \"h-xl\",\n\t\"h-2xl\": \"h-2xl\",\n\t\"h-3xl\": \"h-3xl\",\n};\n\n/**\n * Returns a `data-fs-variant` attribute value only when the caller passes one of\n * the ported Fractalstyler semantic variants (leaving native shadcn variants untouched).\n * @stable\n */\nexport function resolveFractalVariant(variant?: string): string | undefined {\n\tif (!variant) return undefined;\n\treturn EXTENDED_VARIANT_SET.has(variant) ? variant : undefined;\n}\n\n/**\n * Maps Fractalstyler's `primary` alias to shadcn's `default` so native button/badge\n * variant classes apply seamlessly, while preserving every existing shadcn variant.\n * @stable\n */\nexport function normalizeShadcnVariant<T extends string>(\n\tvariant: string | undefined,\n\tfallback: T\n): T {\n\tif (!variant || variant === \"primary\") return fallback;\n\tif (variant === \"danger\") return \"destructive\" as T;\n\treturn variant as T;\n}\n\n/**\n * Returns a `data-fs-size` attribute value when the caller passes a Fractalstyler\n * size (`md`, `bs`, `xl`, `2xl`, `3xl`, or `h-xs`..`h-3xl`). Native shadcn sizes\n * (`default`, `xs`, `sm`, `lg`, `icon*`) return undefined so their look is untouched.\n * @stable\n */\nexport function resolveFractalSize(size?: string): FractalSize | undefined {\n\tif (!size) return undefined;\n\treturn EXTENDED_SIZE_MAP[size];\n}\n",
+  "componentCount": 62,
+  "components": [
+    {
+      "name": "accordion",
+      "pascalName": "Accordion",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/accordion",
+      "importStyle": "namespace",
+      "exports": [
+        "Accordion",
+        "AccordionContent",
+        "AccordionItem",
+        "AccordionTrigger"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Accordion from \"@fractaldesign/fractalsvelte-shadcn/accordion\";\n</script>\n\n<Accordion.Accordion>...</Accordion.Accordion>"
+    },
+    {
+      "name": "alert",
+      "pascalName": "Alert",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/alert",
+      "importStyle": "namespace",
+      "exports": [
+        "Alert",
+        "AlertDescription",
+        "AlertTitle",
+        "AlertAction"
+      ],
+      "description": "Callout banner (`role=\"alert\"`) supporting unified `variant` and `shape` props.",
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": true,
+        "shapeKind": "ContainerShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Alert from \"@fractaldesign/fractalsvelte-shadcn/alert\";\n</script>\n\n<Alert.Alert variant=\"outline\" shape=\"modern\">...</Alert.Alert>"
+    },
+    {
+      "name": "alert-dialog",
+      "pascalName": "AlertDialog",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/alert-dialog",
+      "importStyle": "namespace",
+      "exports": [
+        "AlertDialog",
+        "AlertDialogTitle",
+        "AlertDialogAction",
+        "AlertDialogCancel",
+        "AlertDialogPortal",
+        "AlertDialogFooter",
+        "AlertDialogHeader",
+        "AlertDialogTrigger",
+        "AlertDialogOverlay",
+        "AlertDialogContent",
+        "AlertDialogDescription",
+        "AlertDialogMedia"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as AlertDialog from \"@fractaldesign/fractalsvelte-shadcn/alert-dialog\";\n</script>\n\n<AlertDialog.AlertDialog variant=\"outline\" size=\"sm\">...</AlertDialog.AlertDialog>"
+    },
+    {
+      "name": "aspect-ratio",
+      "pascalName": "AspectRatio",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/aspect-ratio",
+      "importStyle": "namespace",
+      "exports": [
+        "AspectRatio"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as AspectRatio from \"@fractaldesign/fractalsvelte-shadcn/aspect-ratio\";\n</script>\n\n<AspectRatio.AspectRatio>...</AspectRatio.AspectRatio>"
+    },
+    {
+      "name": "attachment",
+      "pascalName": "Attachment",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/attachment",
+      "importStyle": "namespace",
+      "exports": [
+        "Attachment",
+        "AttachmentGroup",
+        "AttachmentMedia",
+        "AttachmentContent",
+        "AttachmentTitle",
+        "AttachmentDescription",
+        "AttachmentActions",
+        "AttachmentAction",
+        "AttachmentTrigger"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Attachment from \"@fractaldesign/fractalsvelte-shadcn/attachment\";\n</script>\n\n<Attachment.Attachment variant=\"outline\" size=\"sm\">...</Attachment.Attachment>"
+    },
+    {
+      "name": "avatar",
+      "pascalName": "Avatar",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/avatar",
+      "importStyle": "namespace",
+      "exports": [
+        "Avatar",
+        "AvatarImage",
+        "AvatarFallback",
+        "AvatarBadge",
+        "AvatarGroup",
+        "AvatarGroupCount"
+      ],
+      "description": "User avatar root supporting unified `size` and `shape` props.",
+      "props": {
+        "hasVariant": false,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Avatar from \"@fractaldesign/fractalsvelte-shadcn/avatar\";\n</script>\n\n<Avatar.Avatar size=\"sm\" shape=\"modern\">...</Avatar.Avatar>"
+    },
+    {
+      "name": "badge",
+      "pascalName": "Badge",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/badge",
+      "importStyle": "named",
+      "exports": [
+        "Badge"
+      ],
+      "description": "Compact status badge or pill link supporting unified `variant`, `size`, and `shape` props.",
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport { Badge } from \"@fractaldesign/fractalsvelte-shadcn/badge\";\n</script>\n\n<Badge variant=\"outline\" size=\"sm\" shape=\"modern\">...</Badge>"
+    },
+    {
+      "name": "breadcrumb",
+      "pascalName": "Breadcrumb",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/breadcrumb",
+      "importStyle": "namespace",
+      "exports": [
+        "Breadcrumb",
+        "BreadcrumbEllipsis",
+        "BreadcrumbItem",
+        "BreadcrumbSeparator",
+        "BreadcrumbLink",
+        "BreadcrumbList",
+        "BreadcrumbPage"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Breadcrumb from \"@fractaldesign/fractalsvelte-shadcn/breadcrumb\";\n</script>\n\n<Breadcrumb.Breadcrumb>...</Breadcrumb.Breadcrumb>"
+    },
+    {
+      "name": "bubble",
+      "pascalName": "Bubble",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/bubble",
+      "importStyle": "namespace",
+      "exports": [
+        "Bubble",
+        "BubbleGroup",
+        "BubbleContent",
+        "BubbleReactions"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Bubble from \"@fractaldesign/fractalsvelte-shadcn/bubble\";\n</script>\n\n<Bubble.Bubble variant=\"outline\">...</Bubble.Bubble>"
+    },
+    {
+      "name": "button",
+      "pascalName": "Button",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/button",
+      "importStyle": "namespace",
+      "exports": [
+        "Props",
+        "Button"
+      ],
+      "description": "Action button or link supporting unified `variant`, `size`, `shape`, and `iconOnly` props.",
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": true
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Button from \"@fractaldesign/fractalsvelte-shadcn/button\";\n</script>\n\n<Button.Props variant=\"outline\" size=\"sm\" shape=\"modern\">...</Button.Props>"
+    },
+    {
+      "name": "button-group",
+      "pascalName": "ButtonGroup",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/button-group",
+      "importStyle": "namespace",
+      "exports": [
+        "ButtonGroup",
+        "ButtonGroupText",
+        "ButtonGroupSeparator"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as ButtonGroup from \"@fractaldesign/fractalsvelte-shadcn/button-group\";\n</script>\n\n<ButtonGroup.ButtonGroup>...</ButtonGroup.ButtonGroup>"
+    },
+    {
+      "name": "calendar",
+      "pascalName": "Calendar",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/calendar",
+      "importStyle": "namespace",
+      "exports": [
+        "Calendar"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Calendar from \"@fractaldesign/fractalsvelte-shadcn/calendar\";\n</script>\n\n<Calendar.Calendar variant=\"outline\" size=\"sm\">...</Calendar.Calendar>"
+    },
+    {
+      "name": "card",
+      "pascalName": "Card",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/card",
+      "importStyle": "namespace",
+      "exports": [
+        "Card",
+        "CardContent",
+        "CardDescription",
+        "CardFooter",
+        "CardHeader",
+        "CardTitle",
+        "CardAction"
+      ],
+      "description": "Surface card container supporting `size` and `ContainerShape` (`shape`) props.",
+      "props": {
+        "hasVariant": false,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ContainerShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Card from \"@fractaldesign/fractalsvelte-shadcn/card\";\n</script>\n\n<Card.Card size=\"sm\" shape=\"modern\">...</Card.Card>"
+    },
+    {
+      "name": "carousel",
+      "pascalName": "Carousel",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/carousel",
+      "importStyle": "namespace",
+      "exports": [
+        "Carousel",
+        "CarouselContent",
+        "CarouselItem",
+        "CarouselPrevious",
+        "CarouselNext"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Carousel from \"@fractaldesign/fractalsvelte-shadcn/carousel\";\n</script>\n\n<Carousel.Carousel variant=\"outline\" size=\"sm\">...</Carousel.Carousel>"
+    },
+    {
+      "name": "chart",
+      "pascalName": "Chart",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/chart",
+      "importStyle": "named",
+      "exports": [
+        "Container",
+        "Tooltip"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport { Container } from \"@fractaldesign/fractalsvelte-shadcn/chart\";\n</script>\n\n<Container variant=\"outline\">...</Container>"
+    },
+    {
+      "name": "checkbox",
+      "pascalName": "Checkbox",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/checkbox",
+      "importStyle": "namespace",
+      "exports": [
+        "Checkbox"
+      ],
+      "description": "Accessible tri-state checkbox supporting unified `size` and `shape` props.",
+      "props": {
+        "hasVariant": false,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Checkbox from \"@fractaldesign/fractalsvelte-shadcn/checkbox\";\n</script>\n\n<Checkbox.Checkbox size=\"sm\" shape=\"modern\">...</Checkbox.Checkbox>"
+    },
+    {
+      "name": "code-block",
+      "pascalName": "CodeBlock",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/code-block",
+      "importStyle": "namespace",
+      "exports": [
+        "CodeBlock",
+        "CodeBlockHeader",
+        "CodeBlockTitle",
+        "CodeBlockActions",
+        "CodeBlockCopyButton",
+        "CodeBlockContent",
+        "CodeBlockLine",
+        "CodeBlockFooter"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as CodeBlock from \"@fractaldesign/fractalsvelte-shadcn/code-block\";\n</script>\n\n<CodeBlock.CodeBlock variant=\"outline\" size=\"sm\">...</CodeBlock.CodeBlock>"
+    },
+    {
+      "name": "collapsible",
+      "pascalName": "Collapsible",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/collapsible",
+      "importStyle": "namespace",
+      "exports": [
+        "Collapsible",
+        "CollapsibleContent",
+        "CollapsibleTrigger"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Collapsible from \"@fractaldesign/fractalsvelte-shadcn/collapsible\";\n</script>\n\n<Collapsible.Collapsible>...</Collapsible.Collapsible>"
+    },
+    {
+      "name": "command",
+      "pascalName": "Command",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/command",
+      "importStyle": "namespace",
+      "exports": [
+        "Command",
+        "CommandDialog",
+        "CommandEmpty",
+        "CommandGroup",
+        "CommandItem",
+        "CommandLinkItem",
+        "CommandInput",
+        "CommandList",
+        "CommandSeparator",
+        "CommandShortcut",
+        "CommandLoading"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Command from \"@fractaldesign/fractalsvelte-shadcn/command\";\n</script>\n\n<Command.Command>...</Command.Command>"
+    },
+    {
+      "name": "context-menu",
+      "pascalName": "ContextMenu",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/context-menu",
+      "importStyle": "namespace",
+      "exports": [
+        "ContextMenu",
+        "ContextMenuSub",
+        "ContextMenuPortal",
+        "ContextMenuItem",
+        "ContextMenuGroupHeading",
+        "ContextMenuGroup",
+        "ContextMenuContent",
+        "ContextMenuTrigger",
+        "ContextMenuShortcut",
+        "ContextMenuRadioItem",
+        "ContextMenuSeparator",
+        "ContextMenuRadioGroup",
+        "ContextMenuSubContent",
+        "ContextMenuSubTrigger",
+        "ContextMenuCheckboxItem",
+        "ContextMenuLabel"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as ContextMenu from \"@fractaldesign/fractalsvelte-shadcn/context-menu\";\n</script>\n\n<ContextMenu.ContextMenu variant=\"outline\">...</ContextMenu.ContextMenu>"
+    },
+    {
+      "name": "dialog",
+      "pascalName": "Dialog",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/dialog",
+      "importStyle": "namespace",
+      "exports": [
+        "Dialog",
+        "DialogTitle",
+        "DialogPortal",
+        "DialogFooter",
+        "DialogHeader",
+        "DialogTrigger",
+        "DialogOverlay",
+        "DialogContent",
+        "DialogDescription",
+        "DialogClose"
+      ],
+      "description": "Modal dialog surface supporting `ContainerShape` (`shape`) and optional close button.",
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ContainerShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Dialog from \"@fractaldesign/fractalsvelte-shadcn/dialog\";\n</script>\n\n<Dialog.Dialog variant=\"outline\" size=\"sm\" shape=\"modern\">...</Dialog.Dialog>"
+    },
+    {
+      "name": "drawer",
+      "pascalName": "Drawer",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/drawer",
+      "importStyle": "namespace",
+      "exports": [
+        "Drawer",
+        "DrawerNestedRoot",
+        "DrawerContent",
+        "DrawerDescription",
+        "DrawerOverlay",
+        "DrawerFooter",
+        "DrawerHeader",
+        "DrawerTitle",
+        "DrawerTrigger",
+        "DrawerPortal",
+        "DrawerClose"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Drawer from \"@fractaldesign/fractalsvelte-shadcn/drawer\";\n</script>\n\n<Drawer.Drawer>...</Drawer.Drawer>"
+    },
+    {
+      "name": "dropdown-menu",
+      "pascalName": "DropdownMenu",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/dropdown-menu",
+      "importStyle": "namespace",
+      "exports": [
+        "DropdownMenu",
+        "DropdownMenuCheckboxGroup",
+        "DropdownMenuCheckboxItem",
+        "DropdownMenuContent",
+        "DropdownMenuPortal",
+        "DropdownMenuGroup",
+        "DropdownMenuItem",
+        "DropdownMenuLabel",
+        "DropdownMenuRadioGroup",
+        "DropdownMenuRadioItem",
+        "DropdownMenuSeparator",
+        "DropdownMenuShortcut",
+        "DropdownMenuSub",
+        "DropdownMenuSubContent",
+        "DropdownMenuSubTrigger",
+        "DropdownMenuTrigger",
+        "DropdownMenuGroupHeading"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as DropdownMenu from \"@fractaldesign/fractalsvelte-shadcn/dropdown-menu\";\n</script>\n\n<DropdownMenu.DropdownMenu variant=\"outline\">...</DropdownMenu.DropdownMenu>"
+    },
+    {
+      "name": "empty",
+      "pascalName": "Empty",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/empty",
+      "importStyle": "namespace",
+      "exports": [
+        "Empty",
+        "EmptyHeader",
+        "EmptyMedia",
+        "EmptyTitle",
+        "EmptyDescription",
+        "EmptyContent"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Empty from \"@fractaldesign/fractalsvelte-shadcn/empty\";\n</script>\n\n<Empty.Empty variant=\"outline\">...</Empty.Empty>"
+    },
+    {
+      "name": "field",
+      "pascalName": "Field",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/field",
+      "importStyle": "named",
+      "exports": [
+        "FieldSet",
+        "FieldLegend",
+        "FieldGroup",
+        "FieldContent",
+        "FieldLabel",
+        "FieldTitle",
+        "FieldDescription",
+        "FieldSeparator",
+        "FieldError"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport { FieldSet } from \"@fractaldesign/fractalsvelte-shadcn/field\";\n</script>\n\n<FieldSet variant=\"outline\">...</FieldSet>"
+    },
+    {
+      "name": "hover-card",
+      "pascalName": "HoverCard",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/hover-card",
+      "importStyle": "namespace",
+      "exports": [
+        "HoverCard",
+        "HoverCardContent",
+        "HoverCardTrigger",
+        "HoverCardPortal"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as HoverCard from \"@fractaldesign/fractalsvelte-shadcn/hover-card\";\n</script>\n\n<HoverCard.HoverCard>...</HoverCard.HoverCard>"
+    },
+    {
+      "name": "input",
+      "pascalName": "Input",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/input",
+      "importStyle": "namespace",
+      "exports": [
+        "Input"
+      ],
+      "description": "Text or file `<input>` control supporting unified `size` and `shape` props.",
+      "props": {
+        "hasVariant": false,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Input from \"@fractaldesign/fractalsvelte-shadcn/input\";\n</script>\n\n<Input.Input size=\"sm\" shape=\"modern\">...</Input.Input>"
+    },
+    {
+      "name": "input-group",
+      "pascalName": "InputGroup",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/input-group",
+      "importStyle": "namespace",
+      "exports": [
+        "InputGroup",
+        "InputGroupAddon",
+        "InputGroupButton",
+        "InputGroupInput",
+        "InputGroupText",
+        "InputGroupTextarea"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as InputGroup from \"@fractaldesign/fractalsvelte-shadcn/input-group\";\n</script>\n\n<InputGroup.InputGroup variant=\"outline\" size=\"sm\">...</InputGroup.InputGroup>"
+    },
+    {
+      "name": "input-otp",
+      "pascalName": "InputOtp",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/input-otp",
+      "importStyle": "namespace",
+      "exports": [
+        "InputOTP",
+        "InputOTPGroup",
+        "InputOTPSlot",
+        "InputOTPSeparator"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as InputOtp from \"@fractaldesign/fractalsvelte-shadcn/input-otp\";\n</script>\n\n<InputOtp.InputOTP>...</InputOtp.InputOTP>"
+    },
+    {
+      "name": "item",
+      "pascalName": "Item",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/item",
+      "importStyle": "namespace",
+      "exports": [
+        "Item",
+        "ItemGroup",
+        "ItemSeparator",
+        "ItemHeader",
+        "ItemFooter",
+        "ItemContent",
+        "ItemTitle",
+        "ItemDescription",
+        "ItemActions",
+        "ItemMedia"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Item from \"@fractaldesign/fractalsvelte-shadcn/item\";\n</script>\n\n<Item.Item variant=\"outline\" size=\"sm\">...</Item.Item>"
+    },
+    {
+      "name": "kbd",
+      "pascalName": "Kbd",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/kbd",
+      "importStyle": "namespace",
+      "exports": [
+        "Kbd",
+        "KbdGroup"
+      ],
+      "description": "Keyboard shortcut keycap (`<kbd>`) supporting unified `size` and `shape` props.",
+      "props": {
+        "hasVariant": false,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Kbd from \"@fractaldesign/fractalsvelte-shadcn/kbd\";\n</script>\n\n<Kbd.Kbd size=\"sm\" shape=\"modern\">...</Kbd.Kbd>"
+    },
+    {
+      "name": "label",
+      "pascalName": "Label",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/label",
+      "importStyle": "namespace",
+      "exports": [
+        "Label"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Label from \"@fractaldesign/fractalsvelte-shadcn/label\";\n</script>\n\n<Label.Label>...</Label.Label>"
+    },
+    {
+      "name": "marker",
+      "pascalName": "Marker",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/marker",
+      "importStyle": "namespace",
+      "exports": [
+        "Marker",
+        "MarkerIcon",
+        "MarkerContent"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Marker from \"@fractaldesign/fractalsvelte-shadcn/marker\";\n</script>\n\n<Marker.Marker variant=\"outline\">...</Marker.Marker>"
+    },
+    {
+      "name": "menubar",
+      "pascalName": "Menubar",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/menubar",
+      "importStyle": "namespace",
+      "exports": [
+        "Menubar",
+        "MenubarCheckboxItem",
+        "MenubarContent",
+        "MenubarItem",
+        "MenubarRadioItem",
+        "MenubarSeparator",
+        "MenubarShortcut",
+        "MenubarSubContent",
+        "MenubarSubTrigger",
+        "MenubarTrigger",
+        "MenubarMenu",
+        "MenubarGroup",
+        "MenubarSub",
+        "MenubarRadioGroup",
+        "MenubarLabel",
+        "MenubarGroupHeading",
+        "MenubarPortal"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Menubar from \"@fractaldesign/fractalsvelte-shadcn/menubar\";\n</script>\n\n<Menubar.Menubar variant=\"outline\">...</Menubar.Menubar>"
+    },
+    {
+      "name": "message",
+      "pascalName": "Message",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/message",
+      "importStyle": "namespace",
+      "exports": [
+        "Message",
+        "MessageGroup",
+        "MessageAvatar",
+        "MessageContent",
+        "MessageHeader",
+        "MessageFooter"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Message from \"@fractaldesign/fractalsvelte-shadcn/message\";\n</script>\n\n<Message.Message variant=\"outline\">...</Message.Message>"
+    },
+    {
+      "name": "message-scroller",
+      "pascalName": "MessageScroller",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/message-scroller",
+      "importStyle": "namespace",
+      "exports": [
+        "MessageScrollerProvider",
+        "MessageScroller",
+        "MessageScrollerViewport",
+        "MessageScrollerContent",
+        "MessageScrollerItem",
+        "MessageScrollerButton"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as MessageScroller from \"@fractaldesign/fractalsvelte-shadcn/message-scroller\";\n</script>\n\n<MessageScroller.MessageScrollerProvider variant=\"outline\" size=\"sm\">...</MessageScroller.MessageScrollerProvider>"
+    },
+    {
+      "name": "native-select",
+      "pascalName": "NativeSelect",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/native-select",
+      "importStyle": "namespace",
+      "exports": [
+        "NativeSelect",
+        "NativeSelectOption",
+        "NativeSelectOptGroup"
+      ],
+      "description": "Styled native `<select>` wrapper supporting unified `size` and `shape` props.",
+      "props": {
+        "hasVariant": false,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as NativeSelect from \"@fractaldesign/fractalsvelte-shadcn/native-select\";\n</script>\n\n<NativeSelect.NativeSelect size=\"sm\" shape=\"modern\">...</NativeSelect.NativeSelect>"
+    },
+    {
+      "name": "navigation-menu",
+      "pascalName": "NavigationMenu",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/navigation-menu",
+      "importStyle": "namespace",
+      "exports": [
+        "NavigationMenu",
+        "NavigationMenuContent",
+        "NavigationMenuIndicator",
+        "NavigationMenuItem",
+        "NavigationMenuLink",
+        "NavigationMenuList",
+        "NavigationMenuTrigger",
+        "NavigationMenuViewport"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as NavigationMenu from \"@fractaldesign/fractalsvelte-shadcn/navigation-menu\";\n</script>\n\n<NavigationMenu.NavigationMenu>...</NavigationMenu.NavigationMenu>"
+    },
+    {
+      "name": "pagination",
+      "pascalName": "Pagination",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/pagination",
+      "importStyle": "namespace",
+      "exports": [
+        "Pagination",
+        "PaginationContent",
+        "PaginationItem",
+        "PaginationLink",
+        "PaginationPrevButton",
+        "PaginationNextButton",
+        "PaginationEllipsis",
+        "PaginationPrevious",
+        "PaginationNext"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Pagination from \"@fractaldesign/fractalsvelte-shadcn/pagination\";\n</script>\n\n<Pagination.Pagination variant=\"outline\" size=\"sm\">...</Pagination.Pagination>"
+    },
+    {
+      "name": "popover",
+      "pascalName": "Popover",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/popover",
+      "importStyle": "namespace",
+      "exports": [
+        "Popover",
+        "PopoverContent",
+        "PopoverDescription",
+        "PopoverHeader",
+        "PopoverTitle",
+        "PopoverTrigger",
+        "PopoverClose",
+        "PopoverPortal"
+      ],
+      "description": "Floating popover surface supporting `ContainerShape` (`shape`) and alignment props.",
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": true,
+        "shapeKind": "ContainerShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Popover from \"@fractaldesign/fractalsvelte-shadcn/popover\";\n</script>\n\n<Popover.Popover shape=\"modern\">...</Popover.Popover>"
+    },
+    {
+      "name": "progress",
+      "pascalName": "Progress",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/progress",
+      "importStyle": "namespace",
+      "exports": [
+        "Progress"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Progress from \"@fractaldesign/fractalsvelte-shadcn/progress\";\n</script>\n\n<Progress.Progress>...</Progress.Progress>"
+    },
+    {
+      "name": "questionnaire",
+      "pascalName": "Questionnaire",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/questionnaire",
+      "importStyle": "namespace",
+      "exports": [
+        "Questionnaire",
+        "QuestionnaireProgress",
+        "QuestionnaireItem",
+        "QuestionnaireTitle",
+        "QuestionnaireDescription",
+        "QuestionnaireChoices",
+        "QuestionnaireChoice",
+        "QuestionnaireChoiceDescription",
+        "QuestionnaireInput",
+        "QuestionnaireError",
+        "QuestionnaireActions",
+        "QuestionnairePrevious",
+        "QuestionnaireSkip",
+        "QuestionnaireNext",
+        "QuestionnaireSubmit"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Questionnaire from \"@fractaldesign/fractalsvelte-shadcn/questionnaire\";\n</script>\n\n<Questionnaire.Questionnaire variant=\"outline\" size=\"sm\">...</Questionnaire.Questionnaire>"
+    },
+    {
+      "name": "radio-group",
+      "pascalName": "RadioGroup",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/radio-group",
+      "importStyle": "namespace",
+      "exports": [
+        "RadioGroup",
+        "RadioGroupItem"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as RadioGroup from \"@fractaldesign/fractalsvelte-shadcn/radio-group\";\n</script>\n\n<RadioGroup.RadioGroup>...</RadioGroup.RadioGroup>"
+    },
+    {
+      "name": "range-calendar",
+      "pascalName": "RangeCalendar",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/range-calendar",
+      "importStyle": "namespace",
+      "exports": [
+        "RangeCalendar"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as RangeCalendar from \"@fractaldesign/fractalsvelte-shadcn/range-calendar\";\n</script>\n\n<RangeCalendar.RangeCalendar variant=\"outline\" size=\"sm\">...</RangeCalendar.RangeCalendar>"
+    },
+    {
+      "name": "resizable",
+      "pascalName": "Resizable",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/resizable",
+      "importStyle": "named",
+      "exports": [
+        "ResizablePaneGroup",
+        "ResizablePane",
+        "ResizableHandle"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport { ResizablePaneGroup } from \"@fractaldesign/fractalsvelte-shadcn/resizable\";\n</script>\n\n<ResizablePaneGroup>...</ResizablePaneGroup>"
+    },
+    {
+      "name": "scroll-area",
+      "pascalName": "ScrollArea",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/scroll-area",
+      "importStyle": "namespace",
+      "exports": [
+        "ScrollArea",
+        "ScrollAreaScrollbar"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as ScrollArea from \"@fractaldesign/fractalsvelte-shadcn/scroll-area\";\n</script>\n\n<ScrollArea.ScrollArea>...</ScrollArea.ScrollArea>"
+    },
+    {
+      "name": "select",
+      "pascalName": "Select",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/select",
+      "importStyle": "namespace",
+      "exports": [
+        "Select",
+        "SelectGroup",
+        "SelectLabel",
+        "SelectItem",
+        "SelectContent",
+        "SelectTrigger",
+        "SelectSeparator",
+        "SelectScrollDownButton",
+        "SelectScrollUpButton",
+        "SelectGroupHeading",
+        "SelectPortal",
+        "SelectValue"
+      ],
+      "description": "Select dropdown trigger supporting unified `size` and `shape` props.",
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Select from \"@fractaldesign/fractalsvelte-shadcn/select\";\n</script>\n\n<Select.Select variant=\"outline\" size=\"sm\" shape=\"modern\">...</Select.Select>"
+    },
+    {
+      "name": "separator",
+      "pascalName": "Separator",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/separator",
+      "importStyle": "namespace",
+      "exports": [
+        "Separator"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Separator from \"@fractaldesign/fractalsvelte-shadcn/separator\";\n</script>\n\n<Separator.Separator>...</Separator.Separator>"
+    },
+    {
+      "name": "sheet",
+      "pascalName": "Sheet",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/sheet",
+      "importStyle": "namespace",
+      "exports": [
+        "Sheet",
+        "SheetClose",
+        "SheetTrigger",
+        "SheetPortal",
+        "SheetOverlay",
+        "SheetContent",
+        "SheetHeader",
+        "SheetFooter",
+        "SheetTitle",
+        "SheetDescription"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Sheet from \"@fractaldesign/fractalsvelte-shadcn/sheet\";\n</script>\n\n<Sheet.Sheet variant=\"outline\" size=\"sm\">...</Sheet.Sheet>"
+    },
+    {
+      "name": "sidebar",
+      "pascalName": "Sidebar",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/sidebar",
+      "importStyle": "namespace",
+      "exports": [
+        "Sidebar",
+        "SidebarContent",
+        "SidebarFooter",
+        "SidebarGroup",
+        "SidebarGroupAction",
+        "SidebarGroupContent",
+        "SidebarGroupLabel",
+        "SidebarHeader",
+        "SidebarInput",
+        "SidebarInset",
+        "SidebarMenu",
+        "SidebarMenuAction",
+        "SidebarMenuBadge",
+        "SidebarMenuButton",
+        "SidebarMenuItem",
+        "SidebarMenuSkeleton",
+        "SidebarMenuSub",
+        "SidebarMenuSubButton",
+        "SidebarMenuSubItem",
+        "SidebarProvider",
+        "SidebarRail",
+        "SidebarSeparator",
+        "SidebarTrigger"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Sidebar from \"@fractaldesign/fractalsvelte-shadcn/sidebar\";\n</script>\n\n<Sidebar.Sidebar variant=\"outline\" size=\"sm\">...</Sidebar.Sidebar>"
+    },
+    {
+      "name": "skeleton",
+      "pascalName": "Skeleton",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/skeleton",
+      "importStyle": "namespace",
+      "exports": [
+        "Skeleton"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Skeleton from \"@fractaldesign/fractalsvelte-shadcn/skeleton\";\n</script>\n\n<Skeleton.Skeleton>...</Skeleton.Skeleton>"
+    },
+    {
+      "name": "slider",
+      "pascalName": "Slider",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/slider",
+      "importStyle": "namespace",
+      "exports": [
+        "Slider"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Slider from \"@fractaldesign/fractalsvelte-shadcn/slider\";\n</script>\n\n<Slider.Slider>...</Slider.Slider>"
+    },
+    {
+      "name": "sonner",
+      "pascalName": "Sonner",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/sonner",
+      "importStyle": "named",
+      "exports": [
+        "Toaster"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport { Toaster } from \"@fractaldesign/fractalsvelte-shadcn/sonner\";\n</script>\n\n<Toaster>...</Toaster>"
+    },
+    {
+      "name": "spinner",
+      "pascalName": "Spinner",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/spinner",
+      "importStyle": "named",
+      "exports": [
+        "Spinner"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport { Spinner } from \"@fractaldesign/fractalsvelte-shadcn/spinner\";\n</script>\n\n<Spinner>...</Spinner>"
+    },
+    {
+      "name": "switch",
+      "pascalName": "Switch",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/switch",
+      "importStyle": "namespace",
+      "exports": [
+        "Switch"
+      ],
+      "description": "Accessible toggle switch supporting unified `size` and `shape` props.",
+      "props": {
+        "hasVariant": false,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Switch from \"@fractaldesign/fractalsvelte-shadcn/switch\";\n</script>\n\n<Switch.Switch size=\"sm\" shape=\"modern\">...</Switch.Switch>"
+    },
+    {
+      "name": "table",
+      "pascalName": "Table",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/table",
+      "importStyle": "namespace",
+      "exports": [
+        "Table",
+        "TableBody",
+        "TableCaption",
+        "TableCell",
+        "TableFooter",
+        "TableHead",
+        "TableHeader",
+        "TableRow"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Table from \"@fractaldesign/fractalsvelte-shadcn/table\";\n</script>\n\n<Table.Table>...</Table.Table>"
+    },
+    {
+      "name": "tabs",
+      "pascalName": "Tabs",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/tabs",
+      "importStyle": "namespace",
+      "exports": [
+        "Tabs",
+        "TabsContent",
+        "TabsList",
+        "TabsTrigger"
+      ],
+      "description": "Tabs trigger list supporting `variant` (`default` | `line`) and `shape` props.",
+      "props": {
+        "hasVariant": true,
+        "hasSize": false,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Tabs from \"@fractaldesign/fractalsvelte-shadcn/tabs\";\n</script>\n\n<Tabs.Tabs variant=\"outline\" shape=\"modern\">...</Tabs.Tabs>"
+    },
+    {
+      "name": "textarea",
+      "pascalName": "Textarea",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/textarea",
+      "importStyle": "namespace",
+      "exports": [
+        "Textarea"
+      ],
+      "description": "Auto-sizing `<textarea>` container supporting the unified `shape` prop.",
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": true,
+        "shapeKind": "ContainerShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Textarea from \"@fractaldesign/fractalsvelte-shadcn/textarea\";\n</script>\n\n<Textarea.Textarea shape=\"modern\">...</Textarea.Textarea>"
+    },
+    {
+      "name": "toggle",
+      "pascalName": "Toggle",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/toggle",
+      "importStyle": "namespace",
+      "exports": [
+        "Toggle"
+      ],
+      "description": "Pressable two-state toggle button supporting unified `variant`, `size`, and `shape` props.",
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": true,
+        "shapeKind": "ControlShape",
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Toggle from \"@fractaldesign/fractalsvelte-shadcn/toggle\";\n</script>\n\n<Toggle.Toggle variant=\"outline\" size=\"sm\" shape=\"modern\">...</Toggle.Toggle>"
+    },
+    {
+      "name": "toggle-group",
+      "pascalName": "ToggleGroup",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/toggle-group",
+      "importStyle": "namespace",
+      "exports": [
+        "ToggleGroup",
+        "ToggleGroupItem"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": true,
+        "hasSize": true,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as ToggleGroup from \"@fractaldesign/fractalsvelte-shadcn/toggle-group\";\n</script>\n\n<ToggleGroup.ToggleGroup variant=\"outline\" size=\"sm\">...</ToggleGroup.ToggleGroup>"
+    },
+    {
+      "name": "tooltip",
+      "pascalName": "Tooltip",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/tooltip",
+      "importStyle": "namespace",
+      "exports": [
+        "Tooltip",
+        "TooltipContent",
+        "TooltipTrigger",
+        "TooltipProvider",
+        "TooltipPortal"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Tooltip from \"@fractaldesign/fractalsvelte-shadcn/tooltip\";\n</script>\n\n<Tooltip.Tooltip>...</Tooltip.Tooltip>"
+    },
+    {
+      "name": "trace",
+      "pascalName": "Trace",
+      "subpath": "@fractaldesign/fractalsvelte-shadcn/trace",
+      "importStyle": "namespace",
+      "exports": [
+        "Trace",
+        "TraceLine",
+        "TraceIcon",
+        "TraceTitle",
+        "TraceDescription",
+        "TraceCollapsible",
+        "TraceCollapsibleTrigger",
+        "TraceCollapsibleContent"
+      ],
+      "description": null,
+      "props": {
+        "hasVariant": false,
+        "hasSize": false,
+        "hasShape": false,
+        "shapeKind": null,
+        "hasIconOnly": false
+      },
+      "example": "<script lang=\"ts\">\n\timport * as Trace from \"@fractaldesign/fractalsvelte-shadcn/trace\";\n</script>\n\n<Trace.Trace>...</Trace.Trace>"
+    }
+  ]
+}

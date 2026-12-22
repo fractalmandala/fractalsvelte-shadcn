@@ -1,6 +1,6 @@
 # @fractaldesign/fractalsvelte-shadcn
 
-A zero-Tailwind Svelte 5 UI component library and design system forked from [shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) (and [shadcn/ui](https://ui.shadcn.com)), rebuilt on **pure standard CSS**, **Fractalstyler** CSS layers, and unified `variant`, `size`, and `shape` props ported from `@fractaldesign/fractalsvelte-ui`.
+A zero-Tailwind Svelte 5 UI component library (**62 component families**) and design system forked from [shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) (and [shadcn/ui](https://ui.shadcn.com)), rebuilt on **pure standard CSS**, bundled **Fractalstyler** CSS layers, unified `variant`, `size`, `shape`, and `iconOnly` props ported from `@fractaldesign/fractalsvelte-ui`, and a built-in **Agent Skill + 8-tool stdio MCP server**.
 
 - **npm**: https://www.npmjs.com/package/@fractaldesign/fractalsvelte-shadcn
 - **GitHub**: https://github.com/fractalmandala/fractalsvelte-shadcn
@@ -13,7 +13,7 @@ pnpm add @fractaldesign/fractalsvelte-shadcn
 npm install @fractaldesign/fractalsvelte-shadcn
 ```
 
-Import the pure CSS stylesheet once in your root layout or app entry (e.g. `src/routes/+layout.svelte` or `src/main.ts`):
+Import the pure CSS stylesheet once in your root layout or app entry (e.g. `src/routes/+layout.svelte` or `src/main.ts`). You do **not** need to install `tailwindcss` or `@fractaldesign/fractalstyler` separately — the precompiled utility CSS, 7 core Fractalstyler layers, and token bridge are all bundled inside `@fractaldesign/fractalsvelte-shadcn/styles`:
 
 ```ts
 import "@fractaldesign/fractalsvelte-shadcn/styles";
@@ -28,7 +28,6 @@ Import any component from `@fractaldesign/fractalsvelte-shadcn/<component>` (or 
 	import { Button } from "@fractaldesign/fractalsvelte-shadcn/button";
 	import { Badge } from "@fractaldesign/fractalsvelte-shadcn/badge";
 	import * as Card from "@fractaldesign/fractalsvelte-shadcn/card";
-	import * as Dialog from "@fractaldesign/fractalsvelte-shadcn/dialog";
 </script>
 
 <Card.Root shape="curved">
@@ -43,6 +42,21 @@ Import any component from `@fractaldesign/fractalsvelte-shadcn/<component>` (or 
 		<Button variant="themed" size="lg" shape="modern">Continue</Button>
 	</Card.Footer>
 </Card.Root>
+```
+
+## AI Agents (MCP Server & Skill)
+
+The package ships a zero-dependency **8-tool stdio MCP server** (`fractalsvelte-shadcn-mcp`) and an **Agent Skill** (`skills/fractalsvelte-shadcn/SKILL.md`) so AI agents can inspect all 62 components, search Fractalstyler classes, generate layout recipes, scaffold new Svelte 5 components, and lint generated snippets:
+
+```json
+{
+  "mcpServers": {
+    "fractalsvelte-shadcn": {
+      "command": "npx",
+      "args": ["-y", "-p", "@fractaldesign/fractalsvelte-shadcn", "fractalsvelte-shadcn-mcp"]
+    }
+  }
+}
 ```
 
 ## What Makes `fractalsvelte-shadcn` Different
@@ -64,12 +78,19 @@ pnpm size                   # Check CSS/runtime byte budgets
 
 ## Documentation & Guides
 
-- [DESIGN.md](DESIGN.md) — Styling architecture, cascade layer order, token bridge, and shared prop axes
-- [AGENTS.md](AGENTS.md) — Rules and conventions for AI agents working in this repository
-- [DECISIONS.md](DECISIONS.md) — Settled architectural decisions
-- [PITFALLS.md](PITFALLS.md) — CSS, Svelte 5, and build gotchas
-- [docs/README.md](docs/README.md) — Docs workspace notes
-- [CONTRIBUTING.md](CONTRIBUTING.md) — Contribution guidelines
+- **User Docs (`docs/content/`)**:
+  - [docs/content/props.md](docs/content/props.md) — Unified `variant`, `size`, `shape`, and `iconOnly` props
+  - [docs/content/fractalstyler.md](docs/content/fractalstyler.md) — Pure CSS architecture, cascade order, Fractalstyler grammar, and token bridge
+  - [docs/content/composing-layouts.md](docs/content/composing-layouts.md) — Composing pages, settings views, modals, and dashboards
+  - [docs/content/custom-components.md](docs/content/custom-components.md) — Authoring new Svelte 5 components with unified props
+  - [docs/content/mcp.md](docs/content/mcp.md) & [docs/content/skills.md](docs/content/skills.md) — 8-tool stdio MCP server (`fractalsvelte-shadcn-mcp`) and Agent Skill
+- **Repository & Architecture Guides**:
+  - [DESIGN.md](DESIGN.md) — Styling architecture, cascade layer order, token bridge, and shared prop axes
+  - [AGENTS.md](AGENTS.md) — Rules and conventions for AI agents working in this repository
+  - [DECISIONS.md](DECISIONS.md) — Settled architectural decisions
+  - [PITFALLS.md](PITFALLS.md) — CSS, Svelte 5, and build gotchas
+  - [docs/README.md](docs/README.md) — Docs workspace notes
+  - [CONTRIBUTING.md](CONTRIBUTING.md) — Contribution guidelines
 
 ## License & Attribution
 

@@ -1,6 +1,6 @@
 {
 	"name": "@fractaldesign/fractalsvelte-shadcn-monorepo",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "monorepo for fractalsvelte-shadcn — zero-Tailwind Svelte 5 UI library with pure CSS and Fractalstyler",
 	"author": "Fractalmandala",
 	"private": true,
@@ -14,6 +14,7 @@
 		"test": "pnpm --color --reporter append-only -F \"./packages/*\" -F \"./sv-addons/*\" test",
 		"check": "pnpm --parallel check",
 		"check:contracts": "node scripts/check-contracts.mjs",
+		"mcp": "node packages/ui/mcp/server.mjs",
 		"size": "node scripts/size.mjs",
 		"lint": "oxfmt --check && eslint . --no-config-lookup --config eslint.config.js && pnpm check:contracts",
 		"format": "oxfmt",

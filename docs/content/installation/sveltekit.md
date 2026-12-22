@@ -19,7 +19,7 @@ Install `@fractaldesign/fractalsvelte-shadcn` from [npm](https://www.npmjs.com/p
 
 ### Import the pure CSS stylesheet
 
-Import `@fractaldesign/fractalsvelte-shadcn/styles` once in your root layout (`src/routes/+layout.svelte`):
+Import `@fractaldesign/fractalsvelte-shadcn/styles` once in your root layout (`src/routes/+layout.svelte`). No separate `tailwindcss` or `@fractaldesign/fractalstyler` install is required — both the precompiled utilities and the core Fractalstyler CSS layers are bundled inside `@fractaldesign/fractalsvelte-shadcn/styles`:
 
 ```svelte title="src/routes/+layout.svelte" showLineNumbers
 <script lang="ts">
