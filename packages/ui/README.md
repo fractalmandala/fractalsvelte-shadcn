@@ -48,6 +48,10 @@ Import any component from its subpath (`@fractaldesign/fractalsvelte-shadcn/<com
 
 The package ships a zero-dependency **8-tool stdio MCP server** (`fractalsvelte-shadcn-mcp`) and an **Agent Skill** (`skills/fractalsvelte-shadcn/SKILL.md`) so AI agents can inspect all 62 components, search Fractalstyler classes, generate layout recipes, scaffold new Svelte 5 components, and lint generated snippets:
 
+- **UI form fields** (apps asking for Command / Args): Transport `stdio`, Name `fractalsvelte-shadcn`, Command `npx`, Args `-y`, `-p`, `@fractaldesign/fractalsvelte-shadcn`, `fractalsvelte-shadcn-mcp`
+- **Claude Code CLI**: `claude mcp add fractalsvelte-shadcn -- npx -y -p @fractaldesign/fractalsvelte-shadcn fractalsvelte-shadcn-mcp`
+- **JSON (`mcpServers` — Antigravity, Claude Desktop, Cursor, Windsurf)**:
+
 ```json
 {
   "mcpServers": {
@@ -58,6 +62,8 @@ The package ships a zero-dependency **8-tool stdio MCP server** (`fractalsvelte-
   }
 }
 ```
+
+See [docs/content/mcp.md](https://github.com/fractalmandala/fractalsvelte-shadcn/blob/main/docs/content/mcp.md) for VS Code (`.vscode/mcp.json`) and Zed (`context_servers`) formats.
 
 ## Subpath Exports
 

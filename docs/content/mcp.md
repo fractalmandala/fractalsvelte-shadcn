@@ -7,7 +7,24 @@ description: Connect AI agents to @fractaldesign/fractalsvelte-shadcn components
 
 ## Setup
 
-### Using the published npm package
+Pick the format your editor or agent client uses:
+
+### 1. UI Form Fields (Clients that ask for Command, Args, etc.)
+
+| Field | Value (from npm) | Value (local clone) |
+|---|---|---|
+| **Transport / Type** | `stdio` *(local process — no remote URL)* | `stdio` |
+| **Name** | `fractalsvelte-shadcn` | `fractalsvelte-shadcn` |
+| **Command** | `npx` | `node` |
+| **Args** | `-y`, `-p`, `@fractaldesign/fractalsvelte-shadcn`, `fractalsvelte-shadcn-mcp` | `/path/to/fractalsvelte-shadcn/packages/ui/mcp/server.mjs` |
+
+### 2. CLI One-Liner (Claude Code)
+
+```bash
+claude mcp add fractalsvelte-shadcn -- npx -y -p @fractaldesign/fractalsvelte-shadcn fractalsvelte-shadcn-mcp
+```
+
+### 3. JSON (`mcpServers` — Antigravity, Claude Desktop, Claude Code `.mcp.json`, Cursor, Windsurf)
 
 ```json
 {
@@ -20,14 +37,30 @@ description: Connect AI agents to @fractaldesign/fractalsvelte-shadcn components
 }
 ```
 
-### From a local clone
+### 4. JSON (`servers` — VS Code `.vscode/mcp.json`)
 
 ```json
 {
-  "mcpServers": {
+  "servers": {
     "fractalsvelte-shadcn": {
-      "command": "node",
-      "args": ["/path/to/fractalsvelte-shadcn/packages/ui/mcp/server.mjs"]
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "-p", "@fractaldesign/fractalsvelte-shadcn", "fractalsvelte-shadcn-mcp"]
+    }
+  }
+}
+```
+
+### 5. JSON (`context_servers` — Zed `settings.json`)
+
+```json
+{
+  "context_servers": {
+    "fractalsvelte-shadcn": {
+      "command": {
+        "path": "npx",
+        "args": ["-y", "-p", "@fractaldesign/fractalsvelte-shadcn", "fractalsvelte-shadcn-mcp"]
+      }
     }
   }
 }
