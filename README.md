@@ -82,6 +82,11 @@ pnpm check:contracts        # Verify zero Tailwind & cascade contracts
 pnpm size                   # Check CSS/runtime byte budgets
 ```
 
+**Publish command:**
+```bash
+pnpm -F @fractaldesign/fractalsvelte-shadcn publish --access public
+```
+
 ## Documentation & Guides
 
 - **User Docs (`docs/content/`)**:
